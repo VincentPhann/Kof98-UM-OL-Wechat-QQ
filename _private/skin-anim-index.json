@@ -1,0 +1,1900 @@
+{
+  "by_slug": {
+    "duo-lon-tai-lam": [
+      {
+        "id": "10024301",
+        "label": "Skin #1",
+        "name": "Minh Hồn Chi Chủ",
+        "key": "duolongRESZ",
+        "type": "spine",
+        "baseKey": "duolongRE",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/duo-lon-tai-lam-skin-1.png"
+      }
+    ],
+    "ash-xoay-mau-phong-cuong": [
+      {
+        "id": "10023801",
+        "label": "Skin #1",
+        "name": "Ash Xoáy Máu Phong Cuồng (Skin 1)",
+        "key": "heiaxiuRESZ",
+        "type": "spine",
+        "baseKey": "heiaxiuRE",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/ash-xoay-mau-phong-cuong-skin-1.png"
+      },
+      {
+        "id": "heiaxiuRESK",
+        "label": "Skin+",
+        "name": "Biến thể Dark Ash (RESK)",
+        "key": "heiaxiuRESK",
+        "type": "spine",
+        "baseKey": "heiaxiuRE",
+        "avatarImg": ""
+      }
+    ],
+    "leona-di-tai-lam": [
+      {
+        "id": "10023501",
+        "label": "Skin #1",
+        "name": "Leona Dị Tái lâm (Skin 1)",
+        "key": "liannaLASZ",
+        "type": "spine",
+        "baseKey": "liannaLA",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/leona-di-tai-lam-skin-1.png"
+      }
+    ],
+    "return-terry-bogard-2003": [
+      {
+        "id": "teruiTRSZ",
+        "label": "Skin+",
+        "name": "Skin Terry 2003 Tái Lâm #1",
+        "key": "teruiTRSZ",
+        "type": "spine",
+        "baseKey": "teruiTR",
+        "avatarImg": ""
+      },
+      {
+        "id": "teruiTRSC",
+        "label": "Skin+",
+        "name": "Skin Terry 2003 Tái Lâm #2",
+        "key": "teruiTRSC",
+        "type": "spine",
+        "baseKey": "teruiTR",
+        "avatarImg": ""
+      }
+    ],
+    "igniz-tai-lam": [
+      {
+        "id": "10023301",
+        "label": "Skin #1",
+        "name": "Igniz Tái lâm (Skin 1)",
+        "key": "ygnzYGSZ",
+        "type": "spine",
+        "baseKey": "ygnzYG",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/igniz-tai-lam-skin-1.png"
+      },
+      {
+        "id": "10023302",
+        "label": "Skin #2",
+        "name": "Igniz Tái lâm (Skin 2)",
+        "key": "ygnzYGXN",
+        "type": "spine",
+        "baseKey": "ygnzYG",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/igniz-tai-lam-skin-2.png"
+      },
+      {
+        "id": "10023303",
+        "label": "Skin #3",
+        "name": "Igniz Tái lâm (Skin 3)",
+        "key": "ygnzYGSZ",
+        "type": "spine",
+        "baseKey": "ygnzYG",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/igniz-tai-lam-skin-3.png"
+      }
+    ],
+    "iori-di-tai-lam": [
+      {
+        "id": "10023001",
+        "label": "Skin #1",
+        "name": "Iori Dị Tái Lâm (Skin 1)",
+        "key": "bashenBZSZ",
+        "type": "spine",
+        "baseKey": "bashenBZ",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100230-skin-1.png"
+      }
+    ],
+    "athena-tai-lam": [
+      {
+        "id": "10022801",
+        "label": "Skin #1",
+        "name": "Athena Tái lâm (Skin 1)",
+        "key": "yadiannaMGSZ",
+        "type": "spine",
+        "baseKey": "yadiannaMG",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100228-skin-1.png"
+      }
+    ],
+    "vice-tai-lam": [
+      {
+        "id": "10022701",
+        "label": "Skin #1",
+        "name": "Vice Tái lâm (Skin 1)",
+        "key": "weisiKIVSZ",
+        "type": "spine",
+        "baseKey": "weisiKIV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100227-skin-1.png"
+      }
+    ],
+    "jenet": [
+      {
+        "id": "10022601",
+        "label": "Skin #1",
+        "name": "Jenet (Skin 1)",
+        "key": "zhenniteSZ",
+        "type": "spine",
+        "baseKey": "zhennite",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/jenet-skin-1.png"
+      }
+    ],
+    "shermie-loi-tai-lam": [
+      {
+        "id": "10022501",
+        "label": "Skin #1",
+        "name": "Shermie Lôi Tái lâm (Skin 1)",
+        "key": "lzxemKVSZ",
+        "type": "spine",
+        "baseKey": "lzxemKV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/clark-xv-skin-1.png"
+      },
+      {
+        "id": "10022502",
+        "label": "Skin #2",
+        "name": "Shermie Lôi Tái lâm (Skin 2)",
+        "key": "lzxemKVSD",
+        "type": "spine",
+        "baseKey": "lzxemKV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/clark-xv-skin-2.png"
+      }
+    ],
+    "mature-tai-lam": [
+      {
+        "id": "10022301",
+        "label": "Skin #1",
+        "name": "Mature Tái lâm (Skin 1)",
+        "key": "maizhuo13RESZ",
+        "type": "spine",
+        "baseKey": "maizhuo13RE",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/choi-xiv-skin-1.png"
+      }
+    ],
+    "orochi-tai-lam": [
+      {
+        "id": "10022201",
+        "label": "Skin #1",
+        "name": "Orochi Tái lâm (Skin 1)",
+        "key": "dasheXISZ",
+        "type": "spine",
+        "baseKey": "dasheXI",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/chizuru-xv-skin-1.png"
+      },
+      {
+        "id": "10022202",
+        "label": "Skin #2",
+        "name": "Orochi Tái lâm (Skin 2)",
+        "key": "dasheXISK",
+        "type": "spine",
+        "baseKey": "dasheXI",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/chizuru-xv-skin-2.png"
+      },
+      {
+        "id": "10022203",
+        "label": "Skin #3",
+        "name": "Orochi Tái lâm (Skin 3)",
+        "key": "dasheXISR",
+        "type": "spine",
+        "baseKey": "dasheXI",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/chizuru-xv-skin-3.png"
+      }
+    ],
+    "saisyu-98-um": [
+      {
+        "id": "10022001",
+        "label": "Skin #1",
+        "name": "Saisyu 98 UM (Skin 1)",
+        "key": "ctczUMsz",
+        "type": "spine",
+        "baseKey": "ctczUM",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/chang-xiv-skin-1.png"
+      },
+      {
+        "id": "10022002",
+        "label": "Skin #2",
+        "name": "Saisyu 98 UM (Skin 2)",
+        "key": "ctczUMsz",
+        "type": "spine",
+        "baseKey": "ctczUM",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/chang-xiv-skin-2.png"
+      }
+    ],
+    "kusanagi": [
+      {
+        "id": "10021701",
+        "label": "Skin #1",
+        "name": "KUSANAGI (Skin 1)",
+        "key": "lctjxh",
+        "type": "spine",
+        "baseKey": "lctj",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/billy-kane-xv-skin-1.png"
+      }
+    ],
+    "momoko-xi": [
+      {
+        "id": "10021301",
+        "label": "Skin #1",
+        "name": "Momoko XI (Skin 1)",
+        "key": "taoziXISZ",
+        "type": "spine",
+        "baseKey": "taoziXI",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100213-skin-1.png"
+      }
+    ],
+    "joe-xv": [
+      {
+        "id": "10021201",
+        "label": "Skin #1",
+        "name": "Joe XV (Skin 1)",
+        "key": "dongzhangXVsz",
+        "type": "spine",
+        "baseKey": "dongzhangXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100212-skin-1.png"
+      }
+    ],
+    "king-of-dinosaurs": [
+      {
+        "id": "10021101",
+        "label": "Skin #1",
+        "name": "King of Dinosaurs (Skin 1)",
+        "key": "blwXVsz",
+        "type": "spine",
+        "baseKey": "blwXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100211-skin-1.png"
+      }
+    ],
+    "omega-rugal-sieu-cap": [
+      {
+        "id": "10021001",
+        "label": "Skin #1",
+        "name": "Omega Rugal Siêu Cấp (Skin 1)",
+        "key": "jjlkeXVsz",
+        "type": "spine",
+        "baseKey": "jjlkeXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/benimaru-xv-skin-1.png"
+      },
+      {
+        "id": "10021002",
+        "label": "Skin #2",
+        "name": "Omega Rugal Siêu Cấp (Skin 2)",
+        "key": "jjlkeXVJR",
+        "type": "spine",
+        "baseKey": "jjlkeXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/benimaru-xv-skin-2.png"
+      }
+    ],
+    "yuri-phi-yen": [
+      {
+        "id": "10020901",
+        "label": "Skin #1",
+        "name": "Yuri Phi Yến (Skin 1)",
+        "key": "bqbhHTTFsz",
+        "type": "spine",
+        "baseKey": "bqbhHTTF",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100209-skin-1.png"
+      }
+    ],
+    "rock-howard-xv": [
+      {
+        "id": "10020801",
+        "label": "Skin #1",
+        "name": "Rock Howard XV (Skin 1)",
+        "key": "lkhhdXVsz",
+        "type": "spine",
+        "baseKey": "lkhhdXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100208-skin-1.png"
+      }
+    ],
+    "ryuji-xv": [
+      {
+        "id": "10020701",
+        "label": "Skin #1",
+        "name": "Ryuji XV (Skin 1)",
+        "key": "sqleXVsz",
+        "type": "spine",
+        "baseKey": "sqleXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100207-skin-1.png"
+      },
+      {
+        "id": "10020702",
+        "label": "Skin #2",
+        "name": "Ryuji XV (Skin 2)",
+        "key": "sqleXVDY",
+        "type": "spine",
+        "baseKey": "sqleXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100207-skin-2.png"
+      }
+    ],
+    "geese-howard-xv": [
+      {
+        "id": "10020601",
+        "label": "Skin #1",
+        "name": "Geese Howard XV (Skin 1)",
+        "key": "jshhdXVsz",
+        "type": "spine",
+        "baseKey": "jshhdXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/angel-xiv-skin-1.png"
+      },
+      {
+        "id": "10020602",
+        "label": "Skin #2",
+        "name": "Geese Howard XV (Skin 2)",
+        "key": "jshhdXVJD",
+        "type": "spine",
+        "baseKey": "jshhdXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/angel-xiv-skin-2.png"
+      }
+    ],
+    "billy-xiv": [
+      {
+        "id": "10011901",
+        "label": "Skin #1",
+        "name": "Billy XIV (Skin 1)",
+        "key": "blkeXVsz",
+        "type": "spine",
+        "baseKey": "blkeXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/adelheid-xi-skin-1.png"
+      }
+    ],
+    "maxima-xv": [
+      {
+        "id": "10020401",
+        "label": "Skin #1",
+        "name": "Maxima XV (Skin 1)",
+        "key": "mkxmXVsz",
+        "type": "spine",
+        "baseKey": "mkxmXV",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100204-skin-1.png"
+      }
+    ],
+    "krohnen": [
+      {
+        "id": "10019901",
+        "label": "Skin #1",
+        "name": "Krohnen (Skin 1)",
+        "key": "kelongxvsz",
+        "type": "spine",
+        "baseKey": "kelongxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100199-skin-1.png"
+      },
+      {
+        "id": "10019902",
+        "label": "Skin #2",
+        "name": "Krohnen (Skin 2)",
+        "key": "kelongxvsz",
+        "type": "spine",
+        "baseKey": "kelongxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100199-skin-2.png"
+      },
+      {
+        "id": "10019903",
+        "label": "Skin #3",
+        "name": "Krohnen (Skin 3)",
+        "key": "kelongxvsz",
+        "type": "spine",
+        "baseKey": "kelongxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100199-skin-3.png"
+      }
+    ],
+    "kula-xv": [
+      {
+        "id": "10019801",
+        "label": "Skin #1",
+        "name": "Kula XV (Skin 1)",
+        "key": "klXVsz",
+        "type": "spine",
+        "baseKey": "kulaXVxw",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/andy-xv-skin-1.png"
+      },
+      {
+        "id": "10019802",
+        "label": "Skin #2",
+        "name": "Kula XV (Skin 2)",
+        "key": "KLXVJJ",
+        "type": "spine",
+        "baseKey": "kulaXVxw",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/andy-xv-skin-2.png"
+      }
+    ],
+    "sylvie-paula-paula": [
+      {
+        "id": "10019701",
+        "label": "Skin #1",
+        "name": "Sylvie Paula Paula (Skin 1)",
+        "key": "xewblblsz",
+        "type": "spine",
+        "baseKey": "xewblbl",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100197-skin-1.png"
+      }
+    ],
+    "k-xv": [
+      {
+        "id": "10019601",
+        "label": "Skin #1",
+        "name": "K' XV (Skin 1)",
+        "key": "kxvsz",
+        "type": "spine",
+        "baseKey": "kxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100196-skin-1.png"
+      },
+      {
+        "id": "10019602",
+        "label": "Skin #2",
+        "name": "K' XV (Skin 2)",
+        "key": "Kxvjr",
+        "type": "spine",
+        "baseKey": "kxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100196-skin-2.png"
+      }
+    ],
+    "shermie-noi-loan": [
+      {
+        "id": "10019501",
+        "label": "Skin #1",
+        "name": "Shermie Nổi Loạn (Skin 1)",
+        "key": "bzxemsz",
+        "type": "spine",
+        "baseKey": "bzxem",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100195-skin-1.png"
+      }
+    ],
+    "yashiro-noi-loan": [
+      {
+        "id": "10019401",
+        "label": "Skin #1",
+        "name": "Yashiro Nổi Loạn (Skin 1)",
+        "key": "bzqjsxvsz",
+        "type": "spine",
+        "baseKey": "bzqjsxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100194-skin-1.png"
+      }
+    ],
+    "chris-noi-loan": [
+      {
+        "id": "10019301",
+        "label": "Skin #1",
+        "name": "Chris Nổi Loạn (Skin 1)",
+        "key": "lklsxvsz",
+        "type": "spine",
+        "baseKey": "lklsxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100193-skin-1.png"
+      }
+    ],
+    "chizuru-xv": [
+      {
+        "id": "10019201",
+        "label": "Skin #1",
+        "name": "Chizuru XV (Skin 1)",
+        "key": "slqhxvsz",
+        "type": "spine",
+        "baseKey": "slqhxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100192-skin-1.png"
+      }
+    ],
+    "meitenkun-xv": [
+      {
+        "id": "10019101",
+        "label": "Skin #1",
+        "name": "Meitenkun XV (Skin 1)",
+        "key": "mtjxvsz",
+        "type": "spine",
+        "baseKey": "mtjxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100191-skin-1.png"
+      }
+    ],
+    "ash-xiii": [
+      {
+        "id": "10019001",
+        "label": "Skin #1",
+        "name": "Ash XIII (Skin 1)",
+        "key": "axiu13sz",
+        "type": "spine",
+        "baseKey": "axiu13",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100190-skin-1.png"
+      },
+      {
+        "id": "10019002",
+        "label": "Skin #2",
+        "name": "Ash XIII (Skin 2)",
+        "key": "axiu13hd",
+        "type": "spine",
+        "baseKey": "axiu13",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100190-skin-2.png"
+      }
+    ],
+    "benimaru-xv": [
+      {
+        "id": "10018901",
+        "label": "Skin #1",
+        "name": "Benimaru XV (Skin 1)",
+        "key": "ejthwxvsz",
+        "type": "spine",
+        "baseKey": "ejthwxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100189-skin-1.png"
+      }
+    ],
+    "lilly-kane": [
+      {
+        "id": "10018801",
+        "label": "Skin #1",
+        "name": "Lilly Kane (Skin 1)",
+        "key": "lilikaiensz",
+        "type": "spine",
+        "baseKey": "lilikaien",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100188-skin-1.png"
+      }
+    ],
+    "tieu-thu-x": [
+      {
+        "id": "10018601",
+        "label": "Skin #1",
+        "name": "Tiểu Thư X (Skin 1)",
+        "key": "xxiaojiesz",
+        "type": "spine",
+        "baseKey": "xxiaojie",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100186-skin-1.png"
+      }
+    ],
+    "athena-nu-than": [
+      {
+        "id": "10018501",
+        "label": "Skin #1",
+        "name": "Athena Nữ Thần (Skin 1)",
+        "key": "nsathenasz",
+        "type": "spine",
+        "baseKey": "nsathena",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100185-skin-1.png"
+      }
+    ],
+    "whip-xiv": [
+      {
+        "id": "10018401",
+        "label": "Skin #1",
+        "name": "Whip XIV (Skin 1)",
+        "key": "weipuxivsz",
+        "type": "spine",
+        "baseKey": "weipuxiv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100184-skin-1.png"
+      }
+    ],
+    "clark-xv": [
+      {
+        "id": "10018301",
+        "label": "Skin #1",
+        "name": "Clark XV (Skin 1)",
+        "key": "kelakexvsz",
+        "type": "spine",
+        "baseKey": "kelakexv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100183-skin-1.png"
+      }
+    ],
+    "ralf-xv": [
+      {
+        "id": "10018201",
+        "label": "Skin #1",
+        "name": "Ralf XV (Skin 1)",
+        "key": "laerfuxvsz",
+        "type": "spine",
+        "baseKey": "laerfuxv",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100182-skin-1.png"
+      }
+    ],
+    "leona-xv": [
+      {
+        "id": "10018101",
+        "label": "Skin #1",
+        "name": "Leona XV (Skin 1)",
+        "key": "liannasz",
+        "type": "spine",
+        "baseKey": "lianna",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100181-skin-1.png"
+      },
+      {
+        "id": "liannaxd",
+        "label": "Skin+",
+        "name": "Skin Leona XV (XD)",
+        "key": "liannaxd",
+        "type": "spine",
+        "baseKey": "lianna",
+        "avatarImg": ""
+      }
+    ],
+    "w-rugal": [
+      {
+        "id": "10018001",
+        "label": "Skin #1",
+        "name": "Ω Rugal (Skin 1)",
+        "key": "lukaer02umsz",
+        "type": "spine",
+        "baseKey": "lukaer02um",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100180-skin-1.png"
+      },
+      {
+        "id": "10018002",
+        "label": "Skin #2",
+        "name": "Ω Rugal (Skin 2)",
+        "key": "lukaer02umxsz",
+        "type": "spine",
+        "baseKey": "lukaer02um",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100180-skin-2.png"
+      }
+    ],
+    "heidern-xiv": [
+      {
+        "id": "10017901",
+        "label": "Skin #1",
+        "name": "Heidern XIV (Skin 1)",
+        "key": "hadilan14sz",
+        "type": "spine",
+        "baseKey": "hadilan14",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100179-skin-1.png"
+      }
+    ],
+    "shunei-xv": [
+      {
+        "id": "10017801",
+        "label": "Skin #1",
+        "name": "Shun'ei XV (Skin 1)",
+        "key": "sysssz",
+        "type": "bmcx",
+        "baseKey": "syss",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100178-skin-1.png"
+      }
+    ],
+    "dolores": [
+      {
+        "id": "10017701",
+        "label": "Skin #1",
+        "name": "Dolores (Skin 1)",
+        "key": "deluolisisz",
+        "type": "spine",
+        "baseKey": "deluolisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/iori-ban-nang-skin-1.png"
+      }
+    ],
+    "isla": [
+      {
+        "id": "10017601",
+        "label": "Skin #1",
+        "name": "Isla (Skin 1)",
+        "key": "yisilasz",
+        "type": "spine",
+        "baseKey": "yisila",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100176-skin-1.png"
+      }
+    ],
+    "shingo-02-um": [
+      {
+        "id": "10017501",
+        "label": "Skin #1",
+        "name": "Shingo 02 UM (Skin 1)",
+        "key": "shichuizhenwu02sz",
+        "type": "spine",
+        "baseKey": "shichuizhenwu02",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100175-skin-1.png"
+      }
+    ],
+    "duo-lon-xiii": [
+      {
+        "id": "10017401",
+        "label": "Skin #1",
+        "name": "Duo Lon XIII (Skin 1)",
+        "key": "dlsssz",
+        "type": "bmcx",
+        "baseKey": "dlss",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100174-skin-1.png"
+      },
+      {
+        "id": "dlssszer",
+        "label": "Skin+",
+        "name": "Duo Lon XIII (Skin 2)",
+        "key": "dlssszer",
+        "type": "bmcx",
+        "baseKey": "dlss",
+        "avatarImg": ""
+      }
+    ],
+    "kensou-xi": [
+      {
+        "id": "10017301",
+        "label": "Skin #1",
+        "name": "Kensou XI (Skin 1)",
+        "key": "zhuiquanchongsz",
+        "type": "spine",
+        "baseKey": "zhuiquanchong",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100173-skin-1.png"
+      }
+    ],
+    "athena-xi": [
+      {
+        "id": "10017201",
+        "label": "Skin #1",
+        "name": "Athena XI (Skin 1)",
+        "key": "ydnsysz",
+        "type": "bmcx",
+        "baseKey": "ydnsy",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100172-skin-1.png"
+      }
+    ],
+    "kula-xiii": [
+      {
+        "id": "10017101",
+        "label": "Skin #1",
+        "name": "Kula XIII (Skin 1)",
+        "key": "kulasssz",
+        "type": "bmcx",
+        "baseKey": "kulass",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100171-skin-1.png"
+      }
+    ],
+    "kyo-xiv": [
+      {
+        "id": "10017001",
+        "label": "Skin #1",
+        "name": "Kyo XIV (Skin 1)",
+        "key": "caotijingshisisz",
+        "type": "spine",
+        "baseKey": "caotijingshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100170-skin-1.png"
+      },
+      {
+        "id": "10017002",
+        "label": "Skin #2",
+        "name": "Kyo XIV (Skin 2)",
+        "key": "ctj14xsz",
+        "type": "spine",
+        "baseKey": "caotijingshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100170-skin-2.png"
+      }
+    ],
+    "krizalid-99": [
+      {
+        "id": "10016901",
+        "label": "Skin #1",
+        "name": "Krizalid 99 (Skin 1)",
+        "key": "glcsz",
+        "type": "bmcx",
+        "baseKey": "glcldjj",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100169-skin-1.png"
+      }
+    ],
+    "vanessa-xiv": [
+      {
+        "id": "10016801",
+        "label": "Skin #1",
+        "name": "Vanessa XIV (Skin 1)",
+        "key": "wennisha14sz",
+        "type": "spine",
+        "baseKey": "wennisha14",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100168-skin-1.png"
+      }
+    ],
+    "iori-xiv": [
+      {
+        "id": "10016601",
+        "label": "Skin #1",
+        "name": "Iori XIV (Skin 1)",
+        "key": "bashenshisisz",
+        "type": "spine",
+        "baseKey": "bashenshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100166-skin-1.png"
+      },
+      {
+        "id": "10016602",
+        "label": "Skin #2",
+        "name": "Iori XIV (Skin 2)",
+        "key": "bsasssz",
+        "type": "bmcx",
+        "baseKey": "bashenshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100166-skin-2.png"
+      }
+    ],
+    "mary-xiv": [
+      {
+        "id": "10016501",
+        "label": "Skin #1",
+        "name": "Mary XIV (Skin 1)",
+        "key": "mlsssz",
+        "type": "bmcx",
+        "baseKey": "malishisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100165-skin-1.png"
+      }
+    ],
+    "ryuji-xiv": [
+      {
+        "id": "10016401",
+        "label": "Skin #1",
+        "name": "Ryuji XIV (Skin 1)",
+        "key": "sqlesssz",
+        "type": "bmcx",
+        "baseKey": "ssless",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100164-skin-1.png"
+      }
+    ],
+    "yuri-xiv": [
+      {
+        "id": "10016301",
+        "label": "Skin #1",
+        "name": "Yuri XIV (Skin 1)",
+        "key": "bqbh14sz",
+        "type": "bmcx",
+        "baseKey": "kof14banqibaihe",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100163-skin-1.png"
+      }
+    ],
+    "robert-xiv": [
+      {
+        "id": "10016201",
+        "label": "Skin #1",
+        "name": "Robert XIV (Skin 1)",
+        "key": "lsssz",
+        "type": "bmcx",
+        "baseKey": "luoshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100162-skin-1.png"
+      }
+    ],
+    "mai-xiv": [
+      {
+        "id": "10016101",
+        "label": "Skin #1",
+        "name": "Mai XIV (Skin 1)",
+        "key": "buzhihuowushisiwhx",
+        "type": "bmcx",
+        "baseKey": "buzhihuowushisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100161-skin-1.png"
+      }
+    ],
+    "angel-xiv": [
+      {
+        "id": "10016001",
+        "label": "Skin #1",
+        "name": "Angel XIV (Skin 1)",
+        "key": "aqrsssz",
+        "type": "bmcx",
+        "baseKey": "aqrss",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100160-skin-1.png"
+      }
+    ],
+    "daimon-02-um": [
+      {
+        "id": "10015901",
+        "label": "Skin #1",
+        "name": "Daimon 02 UM (Skin 1)",
+        "key": "dmwlszx",
+        "type": "bmcx",
+        "baseKey": "dmwl",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100159-skin-1.png"
+      },
+      {
+        "id": "dmwlsz",
+        "label": "Skin+",
+        "name": "Daimon (Skin cũ)",
+        "key": "dmwlsz",
+        "type": "bmcx",
+        "baseKey": "dmwl",
+        "avatarImg": ""
+      }
+    ],
+    "elisabeth-xi": [
+      {
+        "id": "10015801",
+        "label": "Skin #1",
+        "name": "Elisabeth XI (Skin 1)",
+        "key": "ylsbshiyishizhuang",
+        "type": "bmcx",
+        "baseKey": "yilishabaishiyi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100158-skin-1.png"
+      }
+    ],
+    "luong": [
+      {
+        "id": "10015701",
+        "label": "Skin #1",
+        "name": "Luong (Skin 1)",
+        "key": "liangshizhuanga",
+        "type": "bmcx",
+        "baseKey": "kof14liang",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100157-skin-1.png"
+      }
+    ],
+    "benimaru-xiii": [
+      {
+        "id": "10015601",
+        "label": "Skin #1",
+        "name": "Benimaru XIII (Skin 1)",
+        "key": "hongwanshisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "erjietanghongwanshisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100156-skin-1.png"
+      }
+    ],
+    "mian": [
+      {
+        "id": "10015501",
+        "label": "Skin #1",
+        "name": "Mian (Skin 1)",
+        "key": "meixingsz",
+        "type": "spine",
+        "baseKey": "meixing",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100155-skin-1.png"
+      }
+    ],
+    "goenitz-02-um": [
+      {
+        "id": "10015401",
+        "label": "Skin #1",
+        "name": "Goenitz 02 UM (Skin 1)",
+        "key": "bsgshi",
+        "type": "bmcx",
+        "baseKey": "baofenggao",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/saiki-skin-1.png"
+      }
+    ],
+    "yashiro-luc-dia-kho-can": [
+      {
+        "id": "10015301",
+        "label": "Skin #1",
+        "name": "Yashiro Lục Địa Khô Cằn (Skin 1)",
+        "key": "huangxiashizhuang",
+        "type": "bmcx",
+        "baseKey": "ghddqjs",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100153-skin-1.png"
+      }
+    ],
+    "shermie-sam-set-cuong-no": [
+      {
+        "id": "10015201",
+        "label": "Skin #1",
+        "name": "Shermie Sấm Sét Cuồng Nộ (Skin 1)",
+        "key": "baoxiazhuang",
+        "type": "bmcx",
+        "baseKey": "baozouxiaermi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100152-skin-1.png"
+      }
+    ],
+    "chris-ngon-lua-dinh-menh": [
+      {
+        "id": "10015101",
+        "label": "Skin #1",
+        "name": "Chris Ngọn Lửa Định Mệnh (Skin 1)",
+        "key": "juexingkelisisz",
+        "type": "bmcx",
+        "baseKey": "dashekelisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/ash-xiii-skin-1.png"
+      },
+      {
+        "id": "10015102",
+        "label": "Skin #2",
+        "name": "Chris Ngọn Lửa Định Mệnh (Skin 2)",
+        "key": "juekechun",
+        "type": "bmcx",
+        "baseKey": "dashekelisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/ash-xiii-skin-2.png"
+      }
+    ],
+    "igniz-02-um": [
+      {
+        "id": "10015001",
+        "label": "Skin #1",
+        "name": "Igniz 02 UM (Skin 1)",
+        "key": "csignizsz",
+        "type": "bmcx",
+        "baseKey": "csigniz",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/iori-xiv-skin-1.png"
+      },
+      {
+        "id": "10015002",
+        "label": "Skin #2",
+        "name": "Igniz 02 UM (Skin 2)",
+        "key": "yiniliumenyisz",
+        "type": "bmcx",
+        "baseKey": "csigniz",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/iori-xiv-skin-2.png"
+      },
+      {
+        "id": "yiniliumenersz",
+        "label": "Skin+",
+        "name": "Igniz 02 UM (Lục Môn 2)",
+        "key": "yiniliumenersz",
+        "type": "bmcx",
+        "baseKey": "csigniz",
+        "avatarImg": ""
+      }
+    ],
+    "kukri": [
+      {
+        "id": "10012601",
+        "label": "Skin #1",
+        "name": "Kukri (Skin 1)",
+        "key": "kukelisz",
+        "type": "bmcx",
+        "baseKey": "kukeli",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100126-skin-1.png"
+      }
+    ],
+    "verse": [
+      {
+        "id": "10012501",
+        "label": "Skin #1",
+        "name": "Verse (Skin 1)",
+        "key": "weiersisz",
+        "type": "bmcx",
+        "baseKey": "weiersi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100125-skin-1.png"
+      }
+    ],
+    "hotaru": [
+      {
+        "id": "10012401",
+        "label": "Skin #1",
+        "name": "Hotaru (Skin 1)",
+        "key": "shuangyeyingshizhuang",
+        "type": "bmcx",
+        "baseKey": "shuangyeying",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100124-skin-1.png"
+      }
+    ],
+    "hein": [
+      {
+        "id": "10012201",
+        "label": "Skin #1",
+        "name": "Hein (Skin 1)",
+        "key": "hesz",
+        "type": "bmcx",
+        "baseKey": "haien",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100122-skin-1.png"
+      }
+    ],
+    "terry-soi-boc-pha": [
+      {
+        "id": "10012101",
+        "label": "Skin #1",
+        "name": "Terry Sói Bộc Phá (Skin 1)",
+        "key": "teruishisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "niuzaiterui",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100121-skin-1.png"
+      }
+    ],
+    "saiki-sau-bien-than": [
+      {
+        "id": "10012001",
+        "label": "Skin #1",
+        "name": "Saiki (Sau biến thân) (Skin 1)",
+        "key": "hongzhaisishizhuang",
+        "type": "bmcx",
+        "baseKey": "yaobizhaisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/athena-xi-skin-1.png"
+      },
+      {
+        "id": "10012002",
+        "label": "Skin #2",
+        "name": "Saiki (Sau biến thân) (Skin 2)",
+        "key": "hongzhaisishengdan",
+        "type": "bmcx",
+        "baseKey": "yaobizhaisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/athena-xi-skin-2.png"
+      }
+    ],
+    "rock-howard": [
+      {
+        "id": "10011801",
+        "label": "Skin #1",
+        "name": "Rock Howard (Skin 1)",
+        "key": "huohuadeshizhuang",
+        "type": "bmcx",
+        "baseKey": "luokehuohuade",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100118-skin-1.png"
+      }
+    ],
+    "choi-xiv": [
+      {
+        "id": "10011701",
+        "label": "Skin #1",
+        "name": "Choi XIV (Skin 1)",
+        "key": "caishisizhuang",
+        "type": "bmcx",
+        "baseKey": "caibaoqishisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100117-skin-1.png"
+      }
+    ],
+    "chang-xiv": [
+      {
+        "id": "10011601",
+        "label": "Skin #1",
+        "name": "Chang XIV (Skin 1)",
+        "key": "chenguohanshisishizhuang",
+        "type": "bmcx",
+        "baseKey": "chenguohanshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100116-skin-1.png"
+      }
+    ],
+    "king-xiii": [
+      {
+        "id": "10011501",
+        "label": "Skin #1",
+        "name": "King XIII (Skin 1)",
+        "key": "qiongshisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "qiongshisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100115-skin-1.png"
+      }
+    ],
+    "maxima-xiv": [
+      {
+        "id": "10011401",
+        "label": "Skin #1",
+        "name": "Maxima XIV (Skin 1)",
+        "key": "makeximashisishizhuang",
+        "type": "bmcx",
+        "baseKey": "makeximashisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100114-skin-1.png"
+      }
+    ],
+    "k-sieu-viet": [
+      {
+        "id": "10011301",
+        "label": "Skin #1",
+        "name": "K' Siêu Việt (Skin 1)",
+        "key": "feixingk",
+        "type": "bmcx",
+        "baseKey": "Kshisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100113-skin-1.png"
+      }
+    ],
+    "kula-tinh-linh-bang": [
+      {
+        "id": "10011201",
+        "label": "Skin #1",
+        "name": "Kula Tinh Linh Băng (Skin 1)",
+        "key": "kulasssz",
+        "type": "bmcx",
+        "baseKey": "kulashisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100112-skin-1.png"
+      },
+      {
+        "id": "kulasd",
+        "label": "Skin+",
+        "name": "Kula (Giáng Sinh)",
+        "key": "kulasd",
+        "type": "bmcx",
+        "baseKey": "kulashisi",
+        "avatarImg": ""
+      }
+    ],
+    "meitenkun": [
+      {
+        "id": "10011101",
+        "label": "Skin #1",
+        "name": "Meitenkun (Skin 1)",
+        "key": "mingtianjunshui",
+        "type": "bmcx",
+        "baseKey": "mingtianjun",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100111-skin-1.png"
+      }
+    ],
+    "mizuchi": [
+      {
+        "id": "10011001",
+        "label": "Skin #1",
+        "name": "Mizuchi (Skin 1)",
+        "key": "jiaoshizhuang",
+        "type": "bmcx",
+        "baseKey": "jiaoshisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100110-skin-1.png"
+      }
+    ],
+    "cuc-han-de-nhi": [
+      {
+        "id": "10010901",
+        "label": "Skin #1",
+        "name": "Cực Hạn Đệ Nhị (Skin 1)",
+        "key": "bantiangoushizhuang",
+        "type": "bmcx",
+        "baseKey": "wushitiangou",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100109-skin-1.png"
+      }
+    ],
+    "mature-ve-dep-tan-khoc": [
+      {
+        "id": "10010801",
+        "label": "Skin #1",
+        "name": "Mature Vẻ Đẹp Tàn Khốc (Skin 1)",
+        "key": "maizhuoxinshizhuang",
+        "type": "bmcx",
+        "baseKey": "maizhuoshisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100108-skin-1.png"
+      }
+    ],
+    "vice-nu-cuoi-tu-vong": [
+      {
+        "id": "10010701",
+        "label": "Skin #1",
+        "name": "Vice Nụ Cười Tử Vong (Skin 1)",
+        "key": "weiersisz",
+        "type": "bmcx",
+        "baseKey": "siwangweixiaoweisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100107-skin-1.png"
+      }
+    ],
+    "kensou-tieu-long-phi-thien": [
+      {
+        "id": "10010601",
+        "label": "Skin #1",
+        "name": "Kensou Tiểu Long Phi Thiên (Skin 1)",
+        "key": "xinquanchongshi",
+        "type": "bmcx",
+        "baseKey": "xinquanzong",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100106-skin-1.png"
+      }
+    ],
+    "athena-sieu-than-tuong": [
+      {
+        "id": "10010501",
+        "label": "Skin #1",
+        "name": "Athena Siêu Thần Tượng (Skin 1)",
+        "key": "yisanyashizhuang",
+        "type": "bmcx",
+        "baseKey": "yisanyadianna",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100105-skin-1.png"
+      },
+      {
+        "id": "10010502",
+        "label": "Skin #2",
+        "name": "Athena Siêu Thần Tượng (Skin 2)",
+        "key": "ydnsysz",
+        "type": "bmcx",
+        "baseKey": "yisanyadianna",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100105-skin-2.png"
+      }
+    ],
+    "duo-lon": [
+      {
+        "id": "10010401",
+        "label": "Skin #1",
+        "name": "Duo Lon (Skin 1)",
+        "key": "duolongshizhuang",
+        "type": "bmcx",
+        "baseKey": "duolong",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100104-skin-1.png"
+      }
+    ],
+    "clark-manh-bao": [
+      {
+        "id": "10010301",
+        "label": "Skin #1",
+        "name": "Clark Mạnh Bạo (Skin 1)",
+        "key": "keqianshuijiaolian",
+        "type": "bmcx",
+        "baseKey": "kelakeshisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100103-skin-1.png"
+      }
+    ],
+    "ralf-quan-nhan": [
+      {
+        "id": "10010201",
+        "label": "Skin #1",
+        "name": "Ralf Quân Nhân (Skin 1)",
+        "key": "lashisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "laerfushisan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100102-skin-1.png"
+      }
+    ],
+    "leona-chien-binh-tham-lang": [
+      {
+        "id": "10010101",
+        "label": "Skin #1",
+        "name": "Leona Chiến Binh Thầm Lặng (Skin 1)",
+        "key": "nashisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "heibaolei",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100101-skin-1.png"
+      }
+    ],
+    "robert-xi": [
+      {
+        "id": "10010001",
+        "label": "Skin #1",
+        "name": "Robert XI (Skin 1)",
+        "key": "luoboteshiyishizhuang",
+        "type": "bmcx",
+        "baseKey": "luoboteshiyi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100100-skin-1.png"
+      }
+    ],
+    "oswald": [
+      {
+        "id": "10009901",
+        "label": "Skin #1",
+        "name": "Oswald (Skin 1)",
+        "key": "yishengaosi",
+        "type": "bmcx",
+        "baseKey": "aosiwaerde",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100099-skin-1.png"
+      }
+    ],
+    "tung-fu-rue": [
+      {
+        "id": "10009601",
+        "label": "Skin #1",
+        "name": "Tung Fu Rue (Skin 1)",
+        "key": "tangxinshizhuang",
+        "type": "bmcx",
+        "baseKey": "tangwushu",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100096-skin-1.png"
+      }
+    ],
+    "shunei": [
+      {
+        "id": "10009501",
+        "label": "Skin #1",
+        "name": "Shun'ei (Skin 1)",
+        "key": "shunyingshizhuang",
+        "type": "bmcx",
+        "baseKey": "shunying",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100095-skin-1.png"
+      }
+    ],
+    "elisabeth": [
+      {
+        "id": "10009101",
+        "label": "Skin #1",
+        "name": "Elisabeth (Skin 1)",
+        "key": "junzhuangshabai",
+        "type": "bmcx",
+        "baseKey": "yilishabai",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100091-skin-1.png"
+      },
+      {
+        "id": "10009102",
+        "label": "Skin #2",
+        "name": "Elisabeth (Skin 2)",
+        "key": "yilishabaiqishi",
+        "type": "bmcx",
+        "baseKey": "yilishabai",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100091-skin-2.png"
+      }
+    ],
+    "geese-ac-mong": [
+      {
+        "id": "10008901",
+        "label": "Skin #1",
+        "name": "Geese Ác Mộng (Skin 1)",
+        "key": "jssssz",
+        "type": "bmcx",
+        "baseKey": "jisishisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100089-skin-1.png"
+      }
+    ],
+    "kyo-hoa-viem-phat-trac": [
+      {
+        "id": "10008801",
+        "label": "Skin #1",
+        "name": "Kyo Hỏa Viêm Phất Trạc (Skin 1)",
+        "key": "xueshengcao",
+        "type": "bmcx",
+        "baseKey": "yandi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/fighter-100088-skin-1.png"
+      }
+    ],
+    "iori-ban-nang": [
+      {
+        "id": "10008701",
+        "label": "Skin #1",
+        "name": "Iori Bản Năng (Skin 1)",
+        "key": "pengkezhuaba",
+        "type": "bmcx",
+        "baseKey": "zhuaba",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/ash-skin-1.png"
+      },
+      {
+        "id": "guibaoba",
+        "label": "Skin+",
+        "name": "Iori Bản Năng (Quỷ Bạo)",
+        "key": "guibaoba",
+        "type": "bmcx",
+        "baseKey": "zhuaba",
+        "avatarImg": ""
+      }
+    ],
+    "mrkarate": [
+      {
+        "id": "10007901",
+        "label": "Skin #1",
+        "name": "Mr.Karate (Skin 1)",
+        "key": "bantiangoushizhuang",
+        "type": "bmcx",
+        "baseKey": "tiangou",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/yuri-2002-um-skin-1.png"
+      }
+    ],
+    "shion": [
+      {
+        "id": "10007401",
+        "label": "Skin #1",
+        "name": "Shion (Skin 1)",
+        "key": "ziyuanshizhuang",
+        "type": "bmcx",
+        "baseKey": "ziyuan",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/kyo-nests-skin-1.png"
+      }
+    ],
+    "ash": [
+      {
+        "id": "10007301",
+        "label": "Skin #1",
+        "name": "Ash (Skin 1)",
+        "key": "hongxiu",
+        "type": "bmcx",
+        "baseKey": "axiu",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/omega-rugal-skin-1.png"
+      },
+      {
+        "id": "10007302",
+        "label": "Skin #2",
+        "name": "Ash (Skin 2)",
+        "key": "xuexiu",
+        "type": "bmcx",
+        "baseKey": "axiu",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/omega-rugal-skin-2.png"
+      }
+    ],
+    "saiki": [
+      {
+        "id": "10007201",
+        "label": "Skin #1",
+        "name": "Saiki (Skin 1)",
+        "key": "zhaisishengdanjieshizhuang",
+        "type": "bmcx",
+        "baseKey": "zhaisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/igniz-skin-1.png"
+      }
+    ],
+    "magaki": [
+      {
+        "id": "10007101",
+        "label": "Skin #1",
+        "name": "Magaki (Skin 1)",
+        "key": "wudaohuoji",
+        "type": "bmcx",
+        "baseKey": "huoji",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/zero-skin-1.png"
+      }
+    ],
+    "mukai": [
+      {
+        "id": "10007001",
+        "label": "Skin #1",
+        "name": "Mukai (Skin 1)",
+        "key": "falaowujie",
+        "type": "bmcx",
+        "baseKey": "wujie",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/clone-zero-skin-1.png"
+      }
+    ],
+    "omega-rugal": [
+      {
+        "id": "10006601",
+        "label": "Skin #1",
+        "name": "Omega Rugal (Skin 1)",
+        "key": "heianlu",
+        "type": "bmcx",
+        "baseKey": "oumilukaer",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/kyo-1-skin-1.png"
+      }
+    ],
+    "maki": [
+      {
+        "id": "10008601",
+        "label": "Skin #1",
+        "name": "Maki (Skin 1)",
+        "key": "hefuwangui",
+        "type": "bmcx",
+        "baseKey": "shenlewangui",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/shion-skin-1.png"
+      }
+    ],
+    "adelheid": [
+      {
+        "id": "10008501",
+        "label": "Skin #1",
+        "name": "Adelheid (Skin 1)",
+        "key": "adehdsz",
+        "type": "bmcx",
+        "baseKey": "aidierhaide",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/magaki-skin-1.png"
+      }
+    ],
+    "nameless": [
+      {
+        "id": "10008001",
+        "label": "Skin #1",
+        "name": "Nameless (Skin 1)",
+        "key": "wumingweilaizhanshi",
+        "type": "bmcx",
+        "baseKey": "wuming",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/mai-2002-um-skin-1.png"
+      }
+    ],
+    "mr-karate-ii": [
+      {
+        "id": "10007801",
+        "label": "Skin #1",
+        "name": "Mr. Karate II (Ryo) (Skin 1)",
+        "key": "heibanqiliangjunzhuang",
+        "type": "bmcx",
+        "baseKey": "banqiliangtiangou",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/mr-karate-ii-skin-1.png"
+      },
+      {
+        "id": "heibanqiliang",
+        "label": "Skin+",
+        "name": "Mr. Karate II (Hắc)",
+        "key": "heibanqiliang",
+        "type": "bmcx",
+        "baseKey": "banqiliangtiangou",
+        "avatarImg": ""
+      }
+    ],
+    "terry-2003": [
+      {
+        "id": "10007701",
+        "label": "Skin #1",
+        "name": "Terry 2003 (Skin 1)",
+        "key": "teruishisanshizhuang",
+        "type": "bmcx",
+        "baseKey": "lingsanterui",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/mr-karate-skin-1.png"
+      }
+    ],
+    "robert-2002-um": [
+      {
+        "id": "10007601",
+        "label": "Skin #1",
+        "name": "Robert 2002 UM (Skin 1)",
+        "key": "lingerjunluo",
+        "type": "bmcx",
+        "baseKey": "lingerluo",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/robert-2002-um-skin-1.png"
+      }
+    ],
+    "igniz": [
+      {
+        "id": "10006501",
+        "label": "Skin #1",
+        "name": "Igniz (Skin 1)",
+        "key": "shengdanyige",
+        "type": "bmcx",
+        "baseKey": "yigenisi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/vanessa-skin-1.png"
+      }
+    ],
+    "krizalid": [
+      {
+        "id": "10006401",
+        "label": "Skin #1",
+        "name": "Krizalid (Skin 1)",
+        "key": "glcsz",
+        "type": "bmcx",
+        "baseKey": "glcldjj",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/ramon-skin-1.png"
+      }
+    ],
+    "zero": [
+      {
+        "id": "10006301",
+        "label": "Skin #1",
+        "name": "ZERO (Skin 1)",
+        "key": "shengzhizero",
+        "type": "bmcx",
+        "baseKey": "zZero",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/seth-skin-1.png"
+      }
+    ],
+    "athena-2002-um": [
+      {
+        "id": "10006201",
+        "label": "Skin #1",
+        "name": "Athena 2002 UM (Skin 1)",
+        "key": "yinghuaya",
+        "type": "bmcx",
+        "baseKey": "lingerya",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/jhun-hoon-skin-1.png"
+      },
+      {
+        "id": "bianfuyadianna",
+        "label": "Skin+",
+        "name": "Athena Dơi",
+        "key": "bianfuyadianna",
+        "type": "bmcx",
+        "baseKey": "lingerya",
+        "avatarImg": ""
+      },
+      {
+        "id": "yadiannashengdan",
+        "label": "Skin+",
+        "name": "Athena Giáng Sinh",
+        "key": "yadiannashengdan",
+        "type": "bmcx",
+        "baseKey": "lingerya",
+        "avatarImg": ""
+      }
+    ],
+    "k": [
+      {
+        "id": "10003801",
+        "label": "Skin #1",
+        "name": "K' (Skin 1)",
+        "key": "Kshisizhuang",
+        "type": "bmcx",
+        "baseKey": "k",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/shingo-skin-1.png"
+      }
+    ],
+    "kula": [
+      {
+        "id": "10003701",
+        "label": "Skin #1",
+        "name": "Kula (Skin 1)",
+        "key": "kulashizhuang",
+        "type": "bmcx",
+        "baseKey": "kula",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/rugal-skin-1.png"
+      },
+      {
+        "id": "10003702",
+        "label": "Skin #2",
+        "name": "Kula (Skin 2)",
+        "key": "xiuxuekula",
+        "type": "bmcx",
+        "baseKey": "kula",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/rugal-skin-2.png"
+      },
+      {
+        "id": "10003703",
+        "label": "Skin #3",
+        "name": "Kula (Skin 3)",
+        "key": "hefukula",
+        "type": "bmcx",
+        "baseKey": "kula",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/rugal-skin-3.png"
+      },
+      {
+        "id": "lifuku",
+        "label": "Skin+",
+        "name": "Kula (Lễ Phục)",
+        "key": "lifuku",
+        "type": "bmcx",
+        "baseKey": "kula",
+        "avatarImg": ""
+      }
+    ],
+    "goenitz": [
+      {
+        "id": "10003401",
+        "label": "Skin #1",
+        "name": "Goenitz (Skin 1)",
+        "key": "yanweinizi",
+        "type": "bmcx",
+        "baseKey": "gaonizi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/heavy-d-skin-1.png"
+      },
+      {
+        "id": "gaonizisheng",
+        "label": "Skin+",
+        "name": "Goenitz Giáng Sinh",
+        "key": "gaonizisheng",
+        "type": "bmcx",
+        "baseKey": "gaonizi",
+        "avatarImg": ""
+      }
+    ],
+    "rugal": [
+      {
+        "id": "10003301",
+        "label": "Skin #1",
+        "name": "Rugal (Skin 1)",
+        "key": "luxinzhuang",
+        "type": "bmcx",
+        "baseKey": "lukaer",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/saisyu-skin-1.png"
+      }
+    ],
+    "momoko": [
+      {
+        "id": "10006101",
+        "label": "Skin #1",
+        "name": "Momoko (Skin 1)",
+        "key": "shaonvtaozi",
+        "type": "bmcx",
+        "baseKey": "taozi",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/lin-skin-1.png"
+      }
+    ],
+    "kasumi": [
+      {
+        "id": "10003601",
+        "label": "Skin #1",
+        "name": "Kasumi (Skin 1)",
+        "key": "dazhengxuesheng",
+        "type": "bmcx",
+        "baseKey": "tengtangxiangcheng",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/brian-skin-1.png"
+      }
+    ],
+    "leona": [
+      {
+        "id": "10002701",
+        "label": "Skin #1",
+        "name": "Leona (Skin 1)",
+        "key": "yongbingna",
+        "type": "bmcx",
+        "baseKey": "leianna",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/vice-skin-1.png"
+      }
+    ],
+    "robert": [
+      {
+        "id": "10002201",
+        "label": "Skin #1",
+        "name": "Robert (Skin 1)",
+        "key": "luoboteshiyishizhuang",
+        "type": "bmcx",
+        "baseKey": "luobote",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/yashiro-skin-1.png"
+      }
+    ],
+    "mai": [
+      {
+        "id": "10001401",
+        "label": "Skin #1",
+        "name": "Mai (Skin 1)",
+        "key": "hefuhuowu",
+        "type": "bmcx",
+        "baseKey": "buzhihuowu",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/kensou-skin-1.png"
+      },
+      {
+        "id": "buzhishizhuang",
+        "label": "Skin+",
+        "name": "Mai Thời Trang",
+        "key": "buzhishizhuang",
+        "type": "bmcx",
+        "baseKey": "buzhihuowu",
+        "avatarImg": ""
+      },
+      {
+        "id": "hwsdz",
+        "label": "Skin+",
+        "name": "Mai Giáng Sinh",
+        "key": "hwsdz",
+        "type": "bmcx",
+        "baseKey": "buzhihuowu",
+        "avatarImg": ""
+      }
+    ],
+    "terry": [
+      {
+        "id": "10000601",
+        "label": "Skin #1",
+        "name": "Terry (Skin 1)",
+        "key": "bangqiute",
+        "type": "bmcx",
+        "baseKey": "terui",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/joe-skin-1.png"
+      }
+    ],
+    "iori": [
+      {
+        "id": "10000401",
+        "label": "Skin #1",
+        "name": "Iori (Skin 1)",
+        "key": "bashensheng",
+        "type": "bmcx",
+        "baseKey": "bashen",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/terry-skin-1.png"
+      },
+      {
+        "id": "10000402",
+        "label": "Skin #2",
+        "name": "Iori (Skin 2)",
+        "key": "bsasssz",
+        "type": "bmcx",
+        "baseKey": "bashen",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/terry-skin-2.png"
+      }
+    ],
+    "kyo": [
+      {
+        "id": "10000301",
+        "label": "Skin #1",
+        "name": "Kyo (Skin 1)",
+        "key": "caoshengzhuang",
+        "type": "bmcx",
+        "baseKey": "caotijing",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/daimon-skin-1.png"
+      }
+    ],
+    "mary": [
+      {
+        "id": "10000201",
+        "label": "Skin #1",
+        "name": "Mary (Skin 1)",
+        "key": "malixinzhuang",
+        "type": "bmcx",
+        "baseKey": "mali",
+        "avatarImg": "/media/images/nhan-vat/skin/avatars/benimaru-skin-1.png"
+      }
+    ],
+    "orochi-yashiro": [
+      {
+        "id": "ddisz",
+        "label": "Skin+",
+        "name": "Orochi Yashiro (Skin)",
+        "key": "ddisz",
+        "type": "bmcx",
+        "baseKey": "bairen",
+        "avatarImg": ""
+      },
+      {
+        "id": "pengkebaoqi",
+        "label": "Skin+",
+        "name": "Orochi Yashiro (Punk)",
+        "key": "pengkebaoqi",
+        "type": "bmcx",
+        "baseKey": "bairen",
+        "avatarImg": ""
+      }
+    ],
+    "athena-asamiya": [
+      {
+        "id": "magongxinzhuang",
+        "label": "Skin+",
+        "name": "Athena (Tân Trang)",
+        "key": "magongxinzhuang",
+        "type": "bmcx",
+        "baseKey": "magongyadianna",
+        "avatarImg": ""
+      }
+    ],
+    "sie-kensou": [
+      {
+        "id": "zhuitangzhuang",
+        "label": "Skin+",
+        "name": "Kensou (Đường Trang)",
+        "key": "zhuitangzhuang",
+        "type": "bmcx",
+        "baseKey": "zhuiquanzong",
+        "avatarImg": ""
+      }
+    ],
+    "yuri-sakazaki": [
+      {
+        "id": "yongyiyouli",
+        "label": "Skin+",
+        "name": "Yuri (Đồ Bơi)",
+        "key": "yongyiyouli",
+        "type": "bmcx",
+        "baseKey": "banqiyouli",
+        "avatarImg": ""
+      }
+    ]
+  }
+}

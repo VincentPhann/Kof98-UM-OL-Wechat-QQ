@@ -1,0 +1,2361 @@
+{
+  "by_key": {
+    "mali": {
+      "key": "mali",
+      "cn": "玛丽",
+      "raw": "玛丽.mali",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\002\\2668d83608f04f38dee10eda55c73d88138002.bobj",
+      "size": 1277954
+    },
+    "jssssz": {
+      "key": "jssssz",
+      "cn": "吉斯十四时装",
+      "raw": "吉斯十四时装.jssssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\002\\beba31f6083f7f11ddc61a91aec121b3091E02.bobj",
+      "size": 597506
+    },
+    "zero": {
+      "key": "zero",
+      "cn": "ZERO",
+      "raw": "ZERO.zero",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\004\\434a521e2e24f1d73f02541cf0addabc054204.bobj",
+      "size": 344580
+    },
+    "bili": {
+      "key": "bili",
+      "cn": "比利",
+      "raw": "比利.bili",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\005\\20c0cb058c13a4f10ae54a3de302785810E805.bobj",
+      "size": 1107973
+    },
+    "kulass": {
+      "key": "kulass",
+      "cn": "库拉十三",
+      "raw": "库拉十三.kulass",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\005\\89d5613c51bdb69f9bc6bf8b405400f40E3205.bobj",
+      "size": 930309
+    },
+    "gaonizi": {
+      "key": "gaonizi",
+      "cn": "高尼兹",
+      "raw": "高尼兹.gaonizi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\006\\2b07b4bc3ead6b493f9d7ab752c3ddb609EA06.bobj",
+      "size": 649734
+    },
+    "nakelulu": {
+      "key": "nakelulu",
+      "cn": "娜可露露",
+      "raw": "娜可露露.nakelulu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\009\\b323660ce6c8a54742f873fee948063f098409.bobj",
+      "size": 623625
+    },
+    "hunhun": {
+      "key": "hunhun",
+      "cn": "混混",
+      "raw": "混混.hunhun",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\010\\28d4b4d4d9c8946ccd622e7574569f5a06140A.bobj",
+      "size": 398346
+    },
+    "yiniliumenersz": {
+      "key": "yiniliumenersz",
+      "cn": "伊尼六门二时装",
+      "raw": "B-sB(伊尼六门二时装.yiniliumenersz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\012\\2fd6f92aa7b781bb99dcd5f3af6b2dab1ADC0C.bobj",
+      "size": 1760268
+    },
+    "yiniliumenyisz": {
+      "key": "yiniliumenyisz",
+      "cn": "伊尼六门一时装",
+      "raw": "B-sB(伊尼六门一时装.yiniliumenyisz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\012\\c2f36b09ba8cd95f4339ba131b1661bf1ADC0C.bobj",
+      "size": 1760268
+    },
+    "chaozhenzhu": {
+      "key": "chaozhenzhu",
+      "cn": "超珍珠",
+      "raw": "超珍珠.chaozhenzhu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\020\\303521a5754d7af4a988b3ce9045697d0BC614.bobj",
+      "size": 771604
+    },
+    "yadiannashengdan": {
+      "key": "yadiannashengdan",
+      "cn": "雅典娜圣诞",
+      "raw": "B-sB$雅典娜圣诞.yadiannashengdan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\023\\e22cb89154f8bf89e95a2ccdfaf7c8d20C0217.bobj",
+      "size": 786967
+    },
+    "jinjiapan": {
+      "key": "jinjiapan",
+      "cn": "金家潘",
+      "raw": "金家潘.jinjiapan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\028\\775286dbf555d6db1c273c54125cc31b0E121C.bobj",
+      "size": 922140
+    },
+    "wushizhihun": {
+      "key": "wushizhihun",
+      "cn": "武士之魂",
+      "raw": "武士之魂.wushizhihun",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\028\\a17435e97003c0d24b504147f0ea58a30F7A1C.bobj",
+      "size": 1014300
+    },
+    "ssless": {
+      "key": "ssless",
+      "cn": "山崎龙二十四",
+      "raw": "山崎龙二十四.ssless",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\029\\21a2f7bab64b8894d9fd819b23870523074C1D.bobj",
+      "size": 478237
+    },
+    "kelisi": {
+      "key": "kelisi",
+      "cn": "克里斯",
+      "raw": "克里斯.kelisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\030\\7cf40ef01c7326bb5269de689f28de6906FA1E.bobj",
+      "size": 457246
+    },
+    "bsass": {
+      "key": "bsass",
+      "cn": "八神庵十四",
+      "raw": "八神庵十四.bsass",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\031\\f8c33f6d8934e2f2eb379a5f519c7c7f0E801F.bobj",
+      "size": 950303
+    },
+    "baozouxiaermi": {
+      "key": "baozouxiaermi",
+      "cn": "暴走夏尔米",
+      "raw": "B-sB!暴走夏尔米.baozouxiaermi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\035\\2d459370283cc6fe21da035029a2daeb085823.bobj",
+      "size": 546851
+    },
+    "huoji": {
+      "key": "huoji",
+      "cn": "祸忌",
+      "raw": "祸忌.huoji",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\037\\80c71e069dfd8d10cb3b5dfd5e73ecf7098E25.bobj",
+      "size": 626213
+    },
+    "weisi": {
+      "key": "weisi",
+      "cn": "薇思",
+      "raw": "薇思.weisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\037\\e418c94d8acb89e4eb7ebed3be280be6063425.bobj",
+      "size": 406565
+    },
+    "aqrss": {
+      "key": "aqrss",
+      "cn": "安琪儿十四",
+      "raw": "安琪儿十四.aqrss",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\039\\564579e97050b06ab34c39e0641212130FAC27.bobj",
+      "size": 1027111
+    },
+    "pengkezhuaba": {
+      "key": "pengkezhuaba",
+      "cn": "朋克爪八",
+      "raw": "朋克爪八.pengkezhuaba",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\039\\6aba82f5fba5b86e2086e6e295681a86143C27.bobj",
+      "size": 1326119
+    },
+    "yszuozhanjijia": {
+      "key": "yszuozhanjijia",
+      "cn": "作战机甲",
+      "raw": "作战机甲.yszuozhanjijia",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\039\\a0609cc6667be9d87beb3ac54b19f9c701CC27.bobj",
+      "size": 117799
+    },
+    "laerfushisan": {
+      "key": "laerfushisan",
+      "cn": "拉尔夫十三",
+      "raw": "拉尔夫十三.laerfushisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\041\\0dac286f90bacfb592d9a41e6d298a220E4E29.bobj",
+      "size": 937513
+    },
+    "zhuaba": {
+      "key": "zhuaba",
+      "cn": "爪八",
+      "raw": "爪八.zhuaba",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\041\\74b77f18a9adc24dd0aa7311c8eb14d10FEE29.bobj",
+      "size": 1044009
+    },
+    "bqbh14sz": {
+      "key": "bqbh14sz",
+      "cn": "坂崎百合14时装",
+      "raw": "B-sB!坂崎百合14时装.bqbh14sz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\042\\06fc61a9f3b186777f623d23c64b8b120B222A.bobj",
+      "size": 729642
+    },
+    "wujieshihua": {
+      "key": "wujieshihua",
+      "cn": "无界石化",
+      "raw": "无界石化.wujieshihua",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\042\\a708dc1019ef7b3b355b432abf9b306d05F62A.bobj",
+      "size": 390698
+    },
+    "lin": {
+      "key": "lin",
+      "cn": "麟",
+      "raw": "麟.lin",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\043\\b5d7343b7c4ad1e2399f0efbc5103f110EE62B.bobj",
+      "size": 976427
+    },
+    "duolongshizhuang": {
+      "key": "duolongshizhuang",
+      "cn": "堕珑时装",
+      "raw": "B-sB!堕珑时装.duolongshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\045\\539411d1fdbac78ebffa67390d688dc31CB62D.bobj",
+      "size": 1881645
+    },
+    "glcsz": {
+      "key": "glcsz",
+      "cn": "古力查时装",
+      "raw": "古力查时装.glcsz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\047\\24842fa592da6a4e217be1be9fc2706807402F.bobj",
+      "size": 475183
+    },
+    "yisanyashizhuang": {
+      "key": "yisanyashizhuang",
+      "cn": "一三雅时装",
+      "raw": "B-sB$一三雅时装.yisanyashizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\047\\49dcb94bab11c1d0d1e66062e15325270BA62F.bobj",
+      "size": 763439
+    },
+    "leianna": {
+      "key": "leianna",
+      "cn": "蕾安娜",
+      "raw": "蕾安娜.leianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\047\\4b231352d54bb58ff8ec979906bdd59007B82F.bobj",
+      "size": 505903
+    },
+    "mingtianjun": {
+      "key": "mingtianjun",
+      "cn": "明天君",
+      "raw": "明天君.mingtianjun",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\048\\2cf4010d9bc89dd27432a4d42b991d91161630.bobj",
+      "size": 1447472
+    },
+    "lixiangfei": {
+      "key": "lixiangfei",
+      "cn": "李香绯",
+      "raw": "李香绯.lixiangfei",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\050\\14c1f5b8d21508439cc791845b82737f0CDE32.bobj",
+      "size": 843314
+    },
+    "bao": {
+      "key": "bao",
+      "cn": "包",
+      "raw": "包.bao",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\054\\0a8aef26999051c07a70e5a002ea810404AE36.bobj",
+      "size": 306742
+    },
+    "bangqiute": {
+      "key": "bangqiute",
+      "cn": "棒球特",
+      "raw": "棒球特.bangqiute",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\055\\c81d061e63179a035dbafcc2e0d06127061837.bobj",
+      "size": 399415
+    },
+    "zhaisishengdanjieshizhuang": {
+      "key": "zhaisishengdanjieshizhuang",
+      "cn": "斋祀圣诞节时装",
+      "raw": "B-sB4斋祀圣诞节时装.zhaisishengdanjieshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\058\\074c66b30f28faad2edf03bb76c0bcef0C7C3A.bobj",
+      "size": 818234
+    },
+    "magongxinzhuang": {
+      "key": "magongxinzhuang",
+      "cn": "麻宫新装",
+      "raw": "麻宫新装.magongxinzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\059\\35d0daebae196122e964bb4a72ec6ec2086E3B.bobj",
+      "size": 552507
+    },
+    "lingerjunluo": {
+      "key": "lingerjunluo",
+      "cn": "零二军罗",
+      "raw": "零二军罗.lingerjunluo",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\061\\b75c9186869251264d4892b055fbe287292A3D.bobj",
+      "size": 2697789
+    },
+    "jiaoshisan": {
+      "key": "jiaoshisan",
+      "cn": "蛟",
+      "raw": "蛟.jiaoshisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\062\\90ddff75e6c79635c1f8b93630a96cb508A23E.bobj",
+      "size": 565822
+    },
+    "chalidu": {
+      "key": "chalidu",
+      "cn": "查力度",
+      "raw": "查力度.chalidu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\062\\cea77ecac8e8515d1eb7621cb789cbc305AA3E.bobj",
+      "size": 371262
+    },
+    "zhuiquanzong": {
+      "key": "zhuiquanzong",
+      "cn": "椎拳崇",
+      "raw": "椎拳崇.zhuiquanzong",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\064\\b04b40c970a93e45abfc3a09f27c0a89060040.bobj",
+      "size": 393280
+    },
+    "ghddqjs": {
+      "key": "ghddqjs",
+      "cn": "干枯大地七枷社",
+      "raw": "B-sB!干枯大地七枷社.ghddqjs",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\068\\4395577b7ad34227d36c94de4ebd665f07E644.bobj",
+      "size": 517700
+    },
+    "zhaisi": {
+      "key": "zhaisi",
+      "cn": "斋祀",
+      "raw": "斋祀.zhaisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\068\\7c8fe8712961ef2b5315d8046c54c094084C44.bobj",
+      "size": 543812
+    },
+    "hefukula": {
+      "key": "hefukula",
+      "cn": "和服库拉",
+      "raw": "和服库拉.hefukula",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\069\\9b42bc64def278c79163d83520a5d673100245.bobj",
+      "size": 1049157
+    },
+    "guibaoba": {
+      "key": "guibaoba",
+      "cn": "鬼暴八",
+      "raw": "鬼暴八.guibaoba",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\069\\d49bd9bd10fc42bb2c03139c6b53849b0C4045.bobj",
+      "size": 802885
+    },
+    "xinshekelisi": {
+      "key": "xinshekelisi",
+      "cn": "新蛇克里斯",
+      "raw": "新蛇克里斯.xinshekelisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\071\\22d216608f6c141fcf2ab302d90886790A1E47.bobj",
+      "size": 663111
+    },
+    "keqianshuijiaolian": {
+      "key": "keqianshuijiaolian",
+      "cn": "克潜水教练",
+      "raw": "B-sB&克潜水教练.keqianshuijiaolian",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\072\\5c65b97d765c23518ecbbe0090e999270D9848.bobj",
+      "size": 890952
+    },
+    "ysbaicaoti": {
+      "key": "ysbaicaoti",
+      "cn": "ys白草薙",
+      "raw": "ys白草薙.ysbaicaoti",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\072\\f3a6aa3c96598f668c797f850235adfa02E448.bobj",
+      "size": 189512
+    },
+    "maizhuo": {
+      "key": "maizhuo",
+      "cn": "麦卓",
+      "raw": "麦卓.maizhuo",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\075\\1ac996af858a958351db686599a4900c06384B.bobj",
+      "size": 407627
+    },
+    "luxinzhuang": {
+      "key": "luxinzhuang",
+      "cn": "卢新装",
+      "raw": "卢新装.luxinzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\075\\f1114a1b54d4ac8a2900d6f198c8c3bb0C404B.bobj",
+      "size": 802891
+    },
+    "gaonizisheng": {
+      "key": "gaonizisheng",
+      "cn": "高尼兹圣",
+      "raw": "高尼兹圣.gaonizisheng",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\076\\08d00329a12774c63f307eec4f78d6df0A0C4C.bobj",
+      "size": 658508
+    },
+    "dmwlsz": {
+      "key": "dmwlsz",
+      "cn": "大门五郎时装",
+      "raw": "大门五郎时装.dmwlsz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\077\\c6c66d92d083e9019194673569c3aeb20A7A4D.bobj",
+      "size": 686669
+    },
+    "zyzcjxin": {
+      "key": "zyzcjxin",
+      "cn": "庄园主场景新",
+      "raw": "庄园主场景新.zyzcjxin",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\082\\31b6019b9a8fb2ea59b67bf8914cd28b034452.bobj",
+      "size": 214098
+    },
+    "hefuhuowu": {
+      "key": "hefuhuowu",
+      "cn": "和服火舞",
+      "raw": "和服火舞.hefuhuowu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\085\\753c5f6e18b474c6ced7081320dd34af074E55.bobj",
+      "size": 478805
+    },
+    "yaobizhaisi": {
+      "key": "yaobizhaisi",
+      "cn": "遥彼斋祀",
+      "raw": "遥彼斋祀.yaobizhaisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\088\\2bcda986c4c427ea14a20875652176630B2658.bobj",
+      "size": 730712
+    },
+    "liangshizhuanga": {
+      "key": "liangshizhuanga",
+      "cn": "梁时装",
+      "raw": "梁时装.liangshizhuanga",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\088\\c31a4a73daa9ff29af547ac52c98180b0F3A58.bobj",
+      "size": 997976
+    },
+    "Kshisizhuang": {
+      "key": "Kshisizhuang",
+      "cn": "十四装",
+      "raw": "K十四装.Kshisizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\089\\42caf2faf3ccb83e8d59c923b51c018207AA59.bobj",
+      "size": 502361
+    },
+    "baozoubashen": {
+      "key": "baozoubashen",
+      "cn": "暴走八神",
+      "raw": "暴走八神.baozoubashen",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\092\\ab5e39df99c389846d77c5ba1761647c0D6A5C.bobj",
+      "size": 879196
+    },
+    "malishisi": {
+      "key": "malishisi",
+      "cn": "玛丽十四",
+      "raw": "玛丽十四.malishisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\095\\8c1f046ef3cd4a27de0d452f2af5927411AA5F.bobj",
+      "size": 1157727
+    },
+    "yigenisi": {
+      "key": "yigenisi",
+      "cn": "伊格尼斯",
+      "raw": "伊格尼斯.yigenisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\097\\3317dd80ad949fe80da456f5a7f9a9eb104461.bobj",
+      "size": 1066081
+    },
+    "baozouqijiashe": {
+      "key": "baozouqijiashe",
+      "cn": "\"暴走七枷社",
+      "raw": "B-sB\"暴走七枷社.baozouqijiashe",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\098\\ca389b51220d07af705445726f84a3dd06FC62.bobj",
+      "size": 457826
+    },
+    "dakeleji": {
+      "key": "dakeleji",
+      "cn": "打可乐机",
+      "raw": "打可乐机.dakeleji",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\098\\dd2a9d5bdbcd6112700cf01a3267d741016262.bobj",
+      "size": 90722
+    },
+    "makeximashisi": {
+      "key": "makeximashisi",
+      "cn": "马克西马十四",
+      "raw": "B-sB$马克西马十四.makeximashisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\100\\ed5e53f760dd7a23f3603631d4671a80125264.bobj",
+      "size": 1200740
+    },
+    "肥肥feifei": {
+      "key": "肥肥feifei",
+      "cn": "肥肥feifei",
+      "raw": "肥肥feifei",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\104\\40ba95f660de15ed9110e4c48f38e534026E68.bobj",
+      "size": 159336
+    },
+    "erjietanghongwanshisan": {
+      "key": "erjietanghongwanshisan",
+      "cn": "二阶堂红丸十三",
+      "raw": "B-sB0二阶堂红丸十三.erjietanghongwanshisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\104\\58d9800c200d795052e0ca036344da8b071068.bobj",
+      "size": 462952
+    },
+    "qiongshisanshizhuang": {
+      "key": "qiongshisanshizhuang",
+      "cn": "琼十三时装",
+      "raw": "B-sB(琼十三时装.qiongshisanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\107\\493b3f2b69e6d811446931ec4336e95e05D26B.bobj",
+      "size": 381547
+    },
+    "huohuadeshizhuang": {
+      "key": "huohuadeshizhuang",
+      "cn": "霍华德时装",
+      "raw": "B-sB%霍华德时装.huohuadeshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\109\\04bd171347790172d31e819ffc0f9ff70A3E6D.bobj",
+      "size": 671341
+    },
+    "banqizhuomo": {
+      "key": "banqizhuomo",
+      "cn": "坂崎琢磨",
+      "raw": "坂崎琢磨.banqizhuomo",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\109\\5901a068eba72339da4875a0f36a0ad70A846D.bobj",
+      "size": 689261
+    },
+    "tangxinshizhuang": {
+      "key": "tangxinshizhuang",
+      "cn": "唐新时装",
+      "raw": "B-sB!唐新时装.tangxinshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\110\\139755efa633d68d511a78dfc46d64fb05FC6E.bobj",
+      "size": 392302
+    },
+    "hadilan": {
+      "key": "hadilan",
+      "cn": "哈迪兰",
+      "raw": "哈迪兰.hadilan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\111\\c7a10bf8b774df4ca219677ca1f2b57e095E6F.bobj",
+      "size": 613999
+    },
+    "hkdgxem": {
+      "key": "hkdgxem",
+      "cn": "荒狂稻光之夏尔米",
+      "raw": "B-sB$荒狂稻光之夏尔米.hkdgxem",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\113\\286635ba5a3990280813a3393c8e57c60C3271.bobj",
+      "size": 799345
+    },
+    "magongyadianna": {
+      "key": "magongyadianna",
+      "cn": "\"麻宫雅典娜",
+      "raw": "B-sB\"麻宫雅典娜.magongyadianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\115\\97a8417af8b94dcc46f7e561c1f3fecb06EE73.bobj",
+      "size": 454259
+    },
+    "jing": {
+      "key": "jing",
+      "cn": "京",
+      "raw": "京.jing",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\122\\8529304522d21816e1bd35c21de6fcbd07D47A.bobj",
+      "size": 513146
+    },
+    "tengtangxiangcheng": {
+      "key": "tengtangxiangcheng",
+      "cn": "藤堂香澄",
+      "raw": "@B-sB#藤堂香澄.tengtangxiangcheng",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\124\\1086b00fc23fb0eb18f6fe0015d8de24063C7C.bobj",
+      "size": 408700
+    },
+    "shenwu": {
+      "key": "shenwu",
+      "cn": "神武",
+      "raw": "神武.shenwu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\129\\d16cd009ef553d4a53cdc6cebf8150e0092281.bobj",
+      "size": 598657
+    },
+    "bianfuyadianna": {
+      "key": "bianfuyadianna",
+      "cn": "\"蝙蝠雅典娜",
+      "raw": "B-sB\"蝙蝠雅典娜.bianfuyadianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\133\\a42f57cee7dc460e2ad2d543d1c440f10CF485.bobj",
+      "size": 849029
+    },
+    "anqier": {
+      "key": "anqier",
+      "cn": "安琪儿",
+      "raw": "安琪儿.anqier",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\134\\457466a1ef66645ef19dd26e8a3ae7870A7A86.bobj",
+      "size": 686726
+    },
+    "luomeng": {
+      "key": "luomeng",
+      "cn": "罗蒙",
+      "raw": "罗蒙.luomeng",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\136\\2363c6fdc21a08841d070e6a15155fb3084288.bobj",
+      "size": 541320
+    },
+    "ylsbshiyishizhuang": {
+      "key": "ylsbshiyishizhuang",
+      "cn": "伊丽莎白十一时装",
+      "raw": "B-sB/伊丽莎白十一时装.ylsbshiyishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\138\\319a144de8b329ca5a22e4b16fd8f02b0DAE8A.bobj",
+      "size": 896650
+    },
+    "banqiliang": {
+      "key": "banqiliang",
+      "cn": "坂崎良",
+      "raw": "坂崎良.banqiliang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\139\\10285aaa5169e04eca0dd6402a1d57f705AC8B.bobj",
+      "size": 371851
+    },
+    "zhenyuanzhai": {
+      "key": "zhenyuanzhai",
+      "cn": "镇元斋",
+      "raw": "镇元斋.zhenyuanzhai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\140\\010cd9e1d3e3f37b7b617b30ea57b92b09388C.bobj",
+      "size": 604300
+    },
+    "bkfz": {
+      "key": "bkfz",
+      "cn": "宝库纷争",
+      "raw": "宝库纷争.bkfz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\141\\b14ccca1562c35bc5aba0d33f2b11165014C8D.bobj",
+      "size": 85133
+    },
+    "gaojijiaoxue": {
+      "key": "gaojijiaoxue",
+      "cn": "高级教学",
+      "raw": "高级教学.gaojijiaoxue",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\144\\7c48060ccaa1eb1b9cafe1026c8b4355055C90.bobj",
+      "size": 351376
+    },
+    "nanguaguai": {
+      "key": "nanguaguai",
+      "cn": "南瓜怪",
+      "raw": "南瓜怪.nanguaguai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\145\\17cf534640147eb9b3782eb39474bb1e027C91.bobj",
+      "size": 162961
+    },
+    "caoshengzhuang": {
+      "key": "caoshengzhuang",
+      "cn": "草圣装",
+      "raw": "草圣装.caoshengzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\145\\8856e9f00b6a6f965b9760c589588bd60A6091.bobj",
+      "size": 680081
+    },
+    "chenguohanshisishizhuang": {
+      "key": "chenguohanshisishizhuang",
+      "cn": "陈国汉十四时装",
+      "raw": "B-sB2陈国汉十四时装.chenguohanshisishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\149\\1c88a730ff3cf78a3668352151ae6fab121E95.bobj",
+      "size": 1187477
+    },
+    "mingtianjunshui": {
+      "key": "mingtianjunshui",
+      "cn": "明天君睡",
+      "raw": "明天君睡.mingtianjunshui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\149\\45c56121c1f6e92029df61d30082f3010FF295.bobj",
+      "size": 1045141
+    },
+    "ziyuanshizhuang": {
+      "key": "ziyuanshizhuang",
+      "cn": "紫苑时装",
+      "raw": "紫苑时装.ziyuanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\150\\0b570ac14d5eae207086e97f5a7ede90244C96.bobj",
+      "size": 2378902
+    },
+    "bashensheng": {
+      "key": "bashensheng",
+      "cn": "八神圣",
+      "raw": "八神圣.bashensheng",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\150\\8c93588110c9ececf84d554209866dfe117096.bobj",
+      "size": 1142934
+    },
+    "hongzhaisishengdan": {
+      "key": "hongzhaisishengdan",
+      "cn": "红斋祀圣诞",
+      "raw": "B-sB&红斋祀圣诞.hongzhaisishengdan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\151\\71369b21ab51722c745d6ef8de5db6080B3E97.bobj",
+      "size": 736919
+    },
+    "kulashizhuang": {
+      "key": "kulashizhuang",
+      "cn": "库拉时装",
+      "raw": "库拉时装.kulashizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\152\\24001238b97b58db60e572ffe23595290CC898.bobj",
+      "size": 837784
+    },
+    "huowufu": {
+      "key": "huowufu",
+      "cn": "火舞复",
+      "raw": "火舞复.huowufu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\155\\47466a45fe2fa5c6fe9413b9a966ef080C389B.bobj",
+      "size": 800923
+    },
+    "csigniz": {
+      "key": "csigniz",
+      "cn": "伊格尼兹",
+      "raw": "伊格尼兹.csigniz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\155\\7c87e7794a383479a59c6f2131bb696518729B.bobj",
+      "size": 1602203
+    },
+    "ziyuan": {
+      "key": "ziyuan",
+      "cn": "紫苑",
+      "raw": "紫苑.ziyuan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\156\\30350b6ba514e41fab9787895bfd0e2521EE9C.bobj",
+      "size": 2223772
+    },
+    "lsssz": {
+      "key": "lsssz",
+      "cn": "罗十四时装",
+      "raw": "罗十四时装.lsssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\158\\59c9eaa24a9cd4c0b1e55b2b8ab04a4a0D589E.bobj",
+      "size": 874654
+    },
+    "bsgshi": {
+      "key": "bsgshi",
+      "cn": "暴神高时",
+      "raw": "暴神高时.bsgshi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\158\\73e9086815451ebf99363925b6f29c16083C9E.bobj",
+      "size": 539806
+    },
+    "daqiche": {
+      "key": "daqiche",
+      "cn": "打汽车",
+      "raw": "打汽车.daqiche",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\161\\8d32207fce6f5de4df9d67aae1929e7401E0A1.bobj",
+      "size": 123041
+    },
+    "dmwl": {
+      "key": "dmwl",
+      "cn": "大门五郎",
+      "raw": "大门五郎.dmwl",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\163\\3d7825f2fbe4e98c8e02731121e44e6d0B7EA3.bobj",
+      "size": 753315
+    },
+    "teruishisanshizhuang": {
+      "key": "teruishisanshizhuang",
+      "cn": "特瑞十三时装",
+      "raw": "B-sB+特瑞十三时装.teruishisanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\169\\e560166d8b1d8f009ceebcf37f8f508b0750A9.bobj",
+      "size": 479401
+    },
+    "dlssszer": {
+      "key": "dlssszer",
+      "cn": "堕隆13时装",
+      "raw": "堕隆13时装.dlssszer",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\172\\74df0ad483b90d26612f36613abe05e909DCAC.bobj",
+      "size": 646316
+    },
+    "caibaojian": {
+      "key": "caibaojian",
+      "cn": "菜宝健",
+      "raw": "菜宝健.caibaojian",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\179\\5e74155791b0fb66900467c1f47ca60d05D0B3.bobj",
+      "size": 381107
+    },
+    "malixinzhuang": {
+      "key": "malixinzhuang",
+      "cn": "玛丽新装",
+      "raw": "玛丽新装.malixinzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\179\\725b433bdf13a2ab34402c5b5bce003513A4B3.bobj",
+      "size": 1287347
+    },
+    "taozi": {
+      "key": "taozi",
+      "cn": "桃子",
+      "raw": "桃子.taozi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\180\\430193962adeb5d380153feedec06e8f0C50B4.bobj",
+      "size": 807092
+    },
+    "axiu": {
+      "key": "axiu",
+      "cn": "阿修",
+      "raw": "阿修.axiu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\180\\e8678bebc4a51a927fc9063ac3f9d61b0A74B4.bobj",
+      "size": 685236
+    },
+    "hefuwangui": {
+      "key": "hefuwangui",
+      "cn": "和服万龟",
+      "raw": "和服万龟.hefuwangui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\182\\215b96d5f0afc62f75c40f266b86afd11A42B6.bobj",
+      "size": 1721014
+    },
+    "banqiyouli": {
+      "key": "banqiyouli",
+      "cn": "坂崎由莉",
+      "raw": "坂崎由莉.banqiyouli",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\182\\e20940774262918195d91667759a07ce07E8B6.bobj",
+      "size": 518326
+    },
+    "baodaxiangzi": {
+      "key": "baodaxiangzi",
+      "cn": "暴打箱子",
+      "raw": "暴打箱子.baodaxiangzi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\183\\67a0f1d0c881fda746bb82b4669ab28b0418B7.bobj",
+      "size": 268471
+    },
+    "yszhaisi": {
+      "key": "yszhaisi",
+      "cn": "ys斋祀",
+      "raw": "ys斋祀.yszhaisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\185\\65b8f786990e0fef783b8b97c54080500366B9.bobj",
+      "size": 222905
+    },
+    "dlss": {
+      "key": "dlss",
+      "cn": "堕隆十三",
+      "raw": "堕隆十三.dlss",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\187\\02766e374832cafc063f118fc9f619fc076ABB.bobj",
+      "size": 486075
+    },
+    "dlsssz": {
+      "key": "dlsssz",
+      "cn": "堕隆13时装",
+      "raw": "堕隆13时装.dlsssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\190\\2f1a4bc889d165c8fb2dd597271412bc09B2BE.bobj",
+      "size": 635582
+    },
+    "bsasssz": {
+      "key": "bsasssz",
+      "cn": "八神庵十四时装",
+      "raw": "B-sB!八神庵十四时装.bsasssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\190\\b0cfbc55718bb405efe1b0cd422e76b50F12BE.bobj",
+      "size": 987838
+    },
+    "hongzhaisi": {
+      "key": "hongzhaisi",
+      "cn": "红斋祀",
+      "raw": "红斋祀.hongzhaisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\190\\ecefac3d9a17c8e67053a92252dab4f60960BE.bobj",
+      "size": 614590
+    },
+    "nvquanjishou": {
+      "key": "nvquanjishou",
+      "cn": "女拳击手",
+      "raw": "女拳击手.nvquanjishou",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\191\\a20e2fbf9a14e2fb7787c6ffc118f8c20366BF.bobj",
+      "size": 222911
+    },
+    "ddisz": {
+      "key": "ddisz",
+      "cn": "大地七时装",
+      "raw": "大地七时装.ddisz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\199\\f13b0337097b41deb2893c9a208d9152089AC7.bobj",
+      "size": 563911
+    },
+    "juexingkelisisz": {
+      "key": "juexingkelisisz",
+      "cn": "觉醒克里斯时装",
+      "raw": "B-sB)觉醒克里斯时装.juexingkelisisz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\201\\af9d9e1d5876b66572fd60fc58c1e1880A64C9.bobj",
+      "size": 681161
+    },
+    "hongwanshisanshizhuang": {
+      "key": "hongwanshisanshizhuang",
+      "cn": "红丸十三时装",
+      "raw": "B-sB-红丸十三时装.hongwanshisanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\203\\3daae5ca5b323d4ea30a2c2c7287db360968CB.bobj",
+      "size": 616651
+    },
+    "weipu": {
+      "key": "weipu",
+      "cn": "薇普",
+      "raw": "薇普.weipu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\204\\c90025483295d5c63bdb947e5422b8ed07A4CC.bobj",
+      "size": 500940
+    },
+    "bashenglan": {
+      "key": "bashenglan",
+      "cn": "八圣蓝",
+      "raw": "八圣蓝.bashenglan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\208\\2f53edfb994861bb3fce234cc53e66da13B2D0.bobj",
+      "size": 1290960
+    },
+    "yisanyadianna": {
+      "key": "yisanyadianna",
+      "cn": "一三雅典娜",
+      "raw": "B-sB!一三雅典娜.yisanyadianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\208\\dd70ecf3dce1b96c23de5ee3692892b90BB4D0.bobj",
+      "size": 767184
+    },
+    "xinquanzong": {
+      "key": "xinquanzong",
+      "cn": "新拳崇",
+      "raw": "新拳崇.xinquanzong",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\209\\05a59d2d777ae19c068f147b41f091aa0FD8D1.bobj",
+      "size": 1038545
+    },
+    "teruishisan": {
+      "key": "teruishisan",
+      "cn": "特瑞十三",
+      "raw": "特瑞十三.teruishisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\211\\a9b87e6001e43f2326a0de5d4d238552077ED3.bobj",
+      "size": 491219
+    },
+    "dongzhang": {
+      "key": "dongzhang",
+      "cn": "东丈",
+      "raw": "东丈.dongzhang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\211\\cf2929e7cfd592e036373d43ea3f04db0706D3.bobj",
+      "size": 460499
+    },
+    "yongyiyouli": {
+      "key": "yongyiyouli",
+      "cn": "泳衣由莉",
+      "raw": "泳衣由莉.yongyiyouli",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\213\\0f270e19eb5def92dbd8bcd3c299a3f0094ED5.bobj",
+      "size": 610005
+    },
+    "wushitiangou": {
+      "key": "wushitiangou",
+      "cn": "武士天狗",
+      "raw": "武士天狗.wushitiangou",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\213\\36ec041c8606e64e188e1f208ffd3f480A64D5.bobj",
+      "size": 681173
+    },
+    "oumilukaer": {
+      "key": "oumilukaer",
+      "cn": "欧米卢卡尔",
+      "raw": "欧米卢卡尔.oumilukaer",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\213\\c91a684fdcdceeffb61edcb52dd3e8fc0C70D5.bobj",
+      "size": 815317
+    },
+    "tanghulu": {
+      "key": "tanghulu",
+      "cn": "糖葫芦",
+      "raw": "糖葫芦.tanghulu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\213\\f77ff8848f1a13ee588372463a445b8a06B6D5.bobj",
+      "size": 440021
+    },
+    "damenwulang": {
+      "key": "damenwulang",
+      "cn": "大门五郎",
+      "raw": "大门五郎.damenwulang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\216\\a19d398f3e828a7154c523bc2e6a8a61050AD8.bobj",
+      "size": 330456
+    },
+    "nashisan": {
+      "key": "nashisan",
+      "cn": "娜十三",
+      "raw": "娜十三.nashisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\217\\52ffe39c823011b8f6a7bfda88ec26ba0CC2D9.bobj",
+      "size": 836313
+    },
+    "baidongzhuang": {
+      "key": "baidongzhuang",
+      "cn": "白冬装",
+      "raw": "白冬装.baidongzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\222\\345a679f1fb3f613bb33a27f0e85f5bc0A00DE.bobj",
+      "size": 655582
+    },
+    "renwulianjiao": {
+      "key": "renwulianjiao",
+      "cn": "任务链蛟",
+      "raw": "任务链蛟.renwulianjiao",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\223\\c5c4e0cb333b00c6b91e8922810c4eb20212DF.bobj",
+      "size": 135903
+    },
+    "siwangweixiaoweisi": {
+      "key": "siwangweixiaoweisi",
+      "cn": "死亡微笑微丝",
+      "raw": "B-sB)死亡微笑微丝.siwangweixiaoweisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\225\\b5b70f18725e361d1e0cc10475af370e088EE1.bobj",
+      "size": 560865
+    },
+    "baofenggao": {
+      "key": "baofenggao",
+      "cn": "暴神高",
+      "raw": "暴神高.baofenggao",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\230\\a5e34d949d9df3eac99708724b0ba2650A32E6.bobj",
+      "size": 668390
+    },
+    "tangwushu": {
+      "key": "tangwushu",
+      "cn": "唐武术",
+      "raw": "唐武术.tangwushu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\231\\c6e5371a7fec06a8df9376b26bbfaaa706EAE7.bobj",
+      "size": 453351
+    },
+    "glcldjj": {
+      "key": "glcldjj",
+      "cn": "古力查力度99",
+      "raw": "古力查力度99.glcldjj",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\236\\0a4c02a79ca85467b38ebc27ea046e8006D8EC.bobj",
+      "size": 448748
+    },
+    "maizhuoshisan": {
+      "key": "maizhuoshisan",
+      "cn": "麦卓十三",
+      "raw": "麦卓十三.maizhuoshisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\236\\6ae68409aca7116a17d14506d5a94d670FB2EC.bobj",
+      "size": 1028844
+    },
+    "hesz": {
+      "key": "hesz",
+      "cn": "海恩时装",
+      "raw": "海恩时装.hesz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\239\\b56f15289b45edd7ff36d7e7c1200a500D96EF.bobj",
+      "size": 890607
+    },
+    "kelakeshisan": {
+      "key": "kelakeshisan",
+      "cn": "克拉克十三",
+      "raw": "克拉克十三.kelakeshisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\243\\dcb98e9289ad2a1006e57f0086b0fdd91040F3.bobj",
+      "size": 1065203
+    },
+    "Kshisi": {
+      "key": "Kshisi",
+      "cn": "十四",
+      "raw": "K十四.Kshisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\245\\ebc807761e2c188578cb4d801eead3a306F8F5.bobj",
+      "size": 456949
+    },
+    "xiaermi": {
+      "key": "xiaermi",
+      "cn": "夏尔米",
+      "raw": "夏尔米.xiaermi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\245\\f1850b4e333737f6139f2e3a48f818360992F5.bobj",
+      "size": 627445
+    },
+    "damenshouweizhan": {
+      "key": "damenshouweizhan",
+      "cn": "大门守卫战",
+      "raw": "@B-sB$大门守卫战.damenshouweizhan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\247\\888d478175d3ccc5a0cc384f7a99b4af022EF7.bobj",
+      "size": 143095
+    },
+    "buzhihuowu": {
+      "key": "buzhihuowu",
+      "cn": "不知火舞",
+      "raw": "不知火舞.buzhihuowu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\250\\d85ec97c729cdb82a436649b7200ccdc0912FA.bobj",
+      "size": 594682
+    },
+    "huosi": {
+      "key": "huosi",
+      "cn": "霍斯",
+      "raw": "霍斯.huosi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\252\\51028495843e77a80b60a636aa084f27071EFC.bobj",
+      "size": 466684
+    },
+    "shuangyeyingshizhuang": {
+      "key": "shuangyeyingshizhuang",
+      "cn": "双叶莹时装",
+      "raw": "B-sB)双叶莹时装.shuangyeyingshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\252\\b4ed8f3b1a64ab0134f02f9c5cb242651524FC.bobj",
+      "size": 1385724
+    },
+    "houguai": {
+      "key": "houguai",
+      "cn": "猴怪",
+      "raw": "猴怪.houguai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\253\\4766c4e6de65ab93198878d491682fb50454FD.bobj",
+      "size": 283901
+    },
+    "hawei": {
+      "key": "hawei",
+      "cn": "哈维",
+      "raw": "哈维.hawei",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\257\\4ee54c8427e1bd157cf045d6bed69cc306F301.bobj",
+      "size": 455425
+    },
+    "banqiliangtiangou": {
+      "key": "banqiliangtiangou",
+      "cn": "坂崎良天狗",
+      "raw": "B-sB%坂崎良天狗.banqiliangtiangou",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\257\\cd83267cced2d9db9c547e91331f123917ED01.bobj",
+      "size": 1568001
+    },
+    "yaobixiaoguai": {
+      "key": "yaobixiaoguai",
+      "cn": "遥彼小怪",
+      "raw": "遥彼小怪.yaobixiaoguai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\259\\2a9036935b3d25f2fa8477a09e09b3cd018F03.bobj",
+      "size": 102147
+    },
+    "hongzhaisishizhuang": {
+      "key": "hongzhaisishizhuang",
+      "cn": "红斋祀时装",
+      "raw": "B-sB'红斋祀时装.hongzhaisishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\262\\f2b0c0a4665306d67d2d89fa244c648c0A7306.bobj",
+      "size": 684806
+    },
+    "quanxun": {
+      "key": "quanxun",
+      "cn": "全勋",
+      "raw": "全勋.quanxun",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\263\\65c8e0ecb6c8372ae33c6b74fd0c10430B0907.bobj",
+      "size": 723207
+    },
+    "kula": {
+      "key": "kula",
+      "cn": "库拉",
+      "raw": "库拉.kula",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\263\\f80d5b190d695fd6be014486cf3b291a09DF07.bobj",
+      "size": 646919
+    },
+    "shuangyeying": {
+      "key": "shuangyeying",
+      "cn": "双叶莹",
+      "raw": "双叶莹.shuangyeying",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\264\\7375bc421f97b388e8d565cfe0c7f0d51B7308.bobj",
+      "size": 1798920
+    },
+    "jisi": {
+      "key": "jisi",
+      "cn": "吉斯",
+      "raw": "吉斯.jisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\265\\fb1fb3e5ca2e1a73bab0fdb1d221abcd074509.bobj",
+      "size": 476425
+    },
+    "saisi": {
+      "key": "saisi",
+      "cn": "赛斯",
+      "raw": "赛斯.saisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\266\\1a22d4210537f921ea082f1e9151639b07450A.bobj",
+      "size": 476426
+    },
+    "laerfu": {
+      "key": "laerfu",
+      "cn": "拉尔夫",
+      "raw": "拉尔夫.laerfu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\270\\964ea3af7936e40d33b55dbe168f30c704CF0E.bobj",
+      "size": 315150
+    },
+    "dazhengxuesheng": {
+      "key": "dazhengxuesheng",
+      "cn": "大正学生",
+      "raw": "大正学生.dazhengxuesheng",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\271\\205e38c3070148170b1dba48dbb40a5e05810F.bobj",
+      "size": 360719
+    },
+    "maizhuoxinshizhuang": {
+      "key": "maizhuoxinshizhuang",
+      "cn": "麦卓新时装",
+      "raw": "B-sB'麦卓新时装.maizhuoxinshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\273\\667c42054799dd2bdf4d51671e56257d125511.bobj",
+      "size": 1201425
+    },
+    "heiluobote": {
+      "key": "heiluobote",
+      "cn": "黑罗伯特",
+      "raw": "黑罗伯特.heiluobote",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\273\\7695da6c9067c2834661afde701402f30B2F11.bobj",
+      "size": 732945
+    },
+    "andi": {
+      "key": "andi",
+      "cn": "安迪",
+      "raw": "安迪.andi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\277\\175db011a59c48ad9a50c8dcea233a1003AB15.bobj",
+      "size": 240405
+    },
+    "k": {
+      "key": "k",
+      "cn": "k",
+      "raw": "k.k",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\277\\434f9daa806aab83e0bdd8884dbd52e009B315.bobj",
+      "size": 635669
+    },
+    "jisishisi": {
+      "key": "jisishisi",
+      "cn": "吉斯十四",
+      "raw": "吉斯十四.jisishisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\277\\8b5db538bf315090d943d3ace44c94d509D715.bobj",
+      "size": 644885
+    },
+    "chenguohanshisi": {
+      "key": "chenguohanshisi",
+      "cn": "陈国汉十四",
+      "raw": "B-sB#陈国汉十四.chenguohanshisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\278\\14dbf41889fbcc87dd4a5942f1a00ac3178716.bobj",
+      "size": 1541910
+    },
+    "lingsanterui": {
+      "key": "lingsanterui",
+      "cn": "零三特瑞",
+      "raw": "零三特瑞.lingsanterui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\278\\3d663deda8019ee4f9242e4530fefb5107BF16.bobj",
+      "size": 507670
+    },
+    "luoqi": {
+      "key": "luoqi",
+      "cn": "洛奇",
+      "raw": "洛奇.luoqi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\280\\98f2c931897c1b429602d7fcca09821805A718.bobj",
+      "size": 370456
+    },
+    "juyoujing": {
+      "key": "juyoujing",
+      "cn": "橘右京",
+      "raw": "橘右京.juyoujing",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\285\\14298d0e1f9ed9b83a1dd07b8c55dfe708BF1D.bobj",
+      "size": 573213
+    },
+    "shichuizhenwu": {
+      "key": "shichuizhenwu",
+      "cn": "矢吹真吾",
+      "raw": "矢吹真吾.shichuizhenwu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\290\\6cc79e84fe3a004aaf06969aab92140d087122.bobj",
+      "size": 553250
+    },
+    "shunying": {
+      "key": "shunying",
+      "cn": "瞬影",
+      "raw": "瞬影.shunying",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\292\\29b07920dae2e8c7ec76b21b8d1889e90C9D24.bobj",
+      "size": 826660
+    },
+    "feixingk": {
+      "key": "feixingk",
+      "cn": "飞行k",
+      "raw": "飞行k.feixingk",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\292\\2c80f68cc53e1976b42264ba8b8488d20AC324.bobj",
+      "size": 705316
+    },
+    "ydnsy": {
+      "key": "ydnsy",
+      "cn": "雅典娜十一",
+      "raw": "雅典娜十一.ydnsy",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\292\\2dd45b2b2eb1213850cbb5a3363b0d4a092724.bobj",
+      "size": 599844
+    },
+    "xiuxuekula": {
+      "key": "xiuxuekula",
+      "cn": "绣雪库拉",
+      "raw": "绣雪库拉.xiuxuekula",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\292\\712e8ae0faae914f422a04c28dcee6b3121524.bobj",
+      "size": 1185060
+    },
+    "kelongzero": {
+      "key": "kelongzero",
+      "cn": "克隆zero",
+      "raw": "克隆zero.kelongzero",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\293\\175257576820b84ded4528dc9c6540ce05D125.bobj",
+      "size": 381221
+    },
+    "jiqiyu": {
+      "key": "jiqiyu",
+      "cn": "机器鱼",
+      "raw": "机器鱼.jiqiyu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\299\\4c19fa030652dec1a1c4ed19cd4b933602612B.bobj",
+      "size": 155947
+    },
+    "ysshanqilonger": {
+      "key": "ysshanqilonger",
+      "cn": "ys山崎龙二",
+      "raw": "B-sB!ys山崎龙二.ysshanqilonger",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\299\\fca66942b0c44968d76ed624567e2f0e07772B.bobj",
+      "size": 489259
+    },
+    "baoxiazhuang": {
+      "key": "baoxiazhuang",
+      "cn": "暴夏装",
+      "raw": "暴夏装.baoxiazhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\304\\bb83b244ca00a27f833fe5264f033eb2080B30.bobj",
+      "size": 527152
+    },
+    "yshuowufu": {
+      "key": "yshuowufu",
+      "cn": "ys火舞复",
+      "raw": "ys火舞复.yshuowufu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\309\\7ea5f51bfab152e5f1021487afe6e702090935.bobj",
+      "size": 592181
+    },
+    "yilishabaiqishi": {
+      "key": "yilishabaiqishi",
+      "cn": "伊丽莎白骑士",
+      "raw": "B-sB&伊丽莎白骑士.yilishabaiqishi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\310\\fca60c4682320fe6c2c7c0462c0e4f550BB536.bobj",
+      "size": 767286
+    },
+    "jiaoshizhuang": {
+      "key": "jiaoshizhuang",
+      "cn": "蛟猩红之月",
+      "raw": "B-sB!蛟猩红之月.jiaoshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\314\\764146cc80935dd4a371cc24465a0c2208313A.bobj",
+      "size": 536890
+    },
+    "shunyingshizhuang": {
+      "key": "shunyingshizhuang",
+      "cn": "\"瞬影时装",
+      "raw": "B-sB\"瞬影时装.shunyingshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\316\\7a9ab3c0852471c101cfa80c79e824a709E13C.bobj",
+      "size": 647484
+    },
+    "heianlu": {
+      "key": "heianlu",
+      "cn": "黑暗卢",
+      "raw": "黑暗卢.heianlu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\316\\97201644f7bb5fcab43c58280c2ac10c118D3C.bobj",
+      "size": 1150268
+    },
+    "wennisha": {
+      "key": "wennisha",
+      "cn": "温妮莎",
+      "raw": "温妮莎.wennisha",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\319\\9d4b0d3bd2598e1471cbefdab6792ce008073F.bobj",
+      "size": 526143
+    },
+    "lingsanhongwan": {
+      "key": "lingsanhongwan",
+      "cn": "零三红丸",
+      "raw": "零三红丸.lingsanhongwan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\321\\db4946e2cbbec1ebbb88cacc96029c0f0A1B41.bobj",
+      "size": 662337
+    },
+    "buzhishizhuang": {
+      "key": "buzhishizhuang",
+      "cn": "不知时装",
+      "raw": "不知时装.buzhishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\323\\ae893c59383696f386f1ec90f9e300970D7143.bobj",
+      "size": 880963
+    },
+    "aidierhaide": {
+      "key": "aidierhaide",
+      "cn": "艾迪尔海德",
+      "raw": "艾迪尔海德.aidierhaide",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\324\\44517410e11ddc9a468c223960c180eb0DAB44.bobj",
+      "size": 895812
+    },
+    "pengkebaoqi": {
+      "key": "pengkebaoqi",
+      "cn": "朋克暴七",
+      "raw": "朋克暴七.pengkebaoqi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\325\\73bd5592e8ea12ef0558511a16350f4506D545.bobj",
+      "size": 447813
+    },
+    "junzhuangshabai": {
+      "key": "junzhuangshabai",
+      "cn": "军装莎白",
+      "raw": "军装莎白.junzhuangshabai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\325\\ac4315f8f4a4a73da4a33fafce82d4fe0B8945.bobj",
+      "size": 756037
+    },
+    "dlsser": {
+      "key": "dlsser",
+      "cn": "堕隆十三",
+      "raw": "堕隆十三.dlsser",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\327\\4db3f54a0f716f810873e6fc518ac432078B47.bobj",
+      "size": 494407
+    },
+    "wumingweilaizhanshi": {
+      "key": "wumingweilaizhanshi",
+      "cn": "无名未来战士",
+      "raw": "B-sB*无名未来战士.wumingweilaizhanshi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\329\\524233415109b47060c7d026e3e19356092D49.bobj",
+      "size": 601417
+    },
+    "gaonizinv": {
+      "key": "gaonizinv",
+      "cn": "高尼子女",
+      "raw": "高尼子女.gaonizinv",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\336\\c5416ea8b81a3386ae3981c64f0962f70A0550.bobj",
+      "size": 656720
+    },
+    "yanweinizi": {
+      "key": "yanweinizi",
+      "cn": "燕尾尼兹",
+      "raw": "燕尾尼兹.yanweinizi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\337\\a4b3af00f375512bf3ccd5234bcf59a214DB51.bobj",
+      "size": 1366865
+    },
+    "lingerya": {
+      "key": "lingerya",
+      "cn": "零二雅",
+      "raw": "零二雅.lingerya",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\339\\89377b384e5ec7c61c18342d982b79a20E9753.bobj",
+      "size": 956243
+    },
+    "yilishabaishiyi": {
+      "key": "yilishabaishiyi",
+      "cn": "伊丽莎白十一",
+      "raw": "B-sB&伊丽莎白十一.yilishabaishiyi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\342\\9877d2cb0e4bb5daa5bcee8fba16a304094356.bobj",
+      "size": 607062
+    },
+    "juekechun": {
+      "key": "juekechun",
+      "cn": "觉克春",
+      "raw": "觉克春.juekechun",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\343\\597d49f663cc85bd1670581a8df9312f098157.bobj",
+      "size": 622935
+    },
+    "baicaoti": {
+      "key": "baicaoti",
+      "cn": "白草薙",
+      "raw": "白草薙.baicaoti",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\343\\eb9af0cae25b89b60e4c0f28e4df65f5093B57.bobj",
+      "size": 605015
+    },
+    "wuming": {
+      "key": "wuming",
+      "cn": "无名",
+      "raw": "无名.wuming",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\347\\5e2980e1c03d62c52418b131103d32fb07175B.bobj",
+      "size": 464731
+    },
+    "caotijing": {
+      "key": "caotijing",
+      "cn": "草薙京",
+      "raw": "草薙京.caotijing",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\347\\64bb700a2089056585f8d901e6b1d68209735B.bobj",
+      "size": 619355
+    },
+    "shanqilonger": {
+      "key": "shanqilonger",
+      "cn": "山崎龙二",
+      "raw": "山崎龙二.shanqilonger",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\348\\ca9401dcbf6782c41ed462619982d58409655C.bobj",
+      "size": 615772
+    },
+    "xueguai": {
+      "key": "xueguai",
+      "cn": "雪怪",
+      "raw": "雪怪.xueguai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\350\\d64a02a3d661eef248725f3e6252d656038F5E.bobj",
+      "size": 233310
+    },
+    "terui": {
+      "key": "terui",
+      "cn": "特瑞",
+      "raw": "特瑞.terui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\354\\8d9eb9120dedcf90e6454a6a47f1bdc5060562.bobj",
+      "size": 394594
+    },
+    "niuzaiterui": {
+      "key": "niuzaiterui",
+      "cn": "牛仔特瑞",
+      "raw": "牛仔特瑞.niuzaiterui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\357\\12e803b1bfbf8efbc5ce61480c56d2c9098165.bobj",
+      "size": 622949
+    },
+    "weiersisz": {
+      "key": "weiersisz",
+      "cn": "威尔斯时装",
+      "raw": "威尔斯时装.weiersisz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\361\\0afe9f4eb764a514bde9c0928cbf342b0AA969.bobj",
+      "size": 698729
+    },
+    "qiongshisan": {
+      "key": "qiongshisan",
+      "cn": "琼十三",
+      "raw": "琼十三.qiongshisan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\363\\2091372d1b985bf45f205cf99ffeabd805276B.bobj",
+      "size": 337771
+    },
+    "jianxixiunv": {
+      "key": "jianxixiunv",
+      "cn": "见习修女",
+      "raw": "见习修女.jianxixiunv",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\365\\78fee4992b2e5f067bddfd6853a30f750A9D6D.bobj",
+      "size": 695661
+    },
+    "kukelisz": {
+      "key": "kukelisz",
+      "cn": "库克里时装",
+      "raw": "库克里时装.kukelisz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\365\\c3fdb186537edacce4c0eba0571889e20EA56D.bobj",
+      "size": 959853
+    },
+    "csignizsz": {
+      "key": "csignizsz",
+      "cn": "伊格尼兹时装",
+      "raw": "伊格尼兹时装.csignizsz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\366\\2630eb624dce106e45bd39a36555efd0199F6E.bobj",
+      "size": 1679214
+    },
+    "duolong": {
+      "key": "duolong",
+      "cn": "堕龙",
+      "raw": "堕龙.duolong",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\367\\1bad9bb6dfa3d1719776905d1a03abbc1B8B6F.bobj",
+      "size": 1805167
+    },
+    "ysbaozouleianna": {
+      "key": "ysbaozouleianna",
+      "cn": "ys暴走蕾安娜",
+      "raw": "B-sB%ys暴走蕾安娜.ysbaozouleianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\370\\7bbb3fffc4af3a888e1fc2fd3b22bee206E172.bobj",
+      "size": 450930
+    },
+    "shengzhizero": {
+      "key": "shengzhizero",
+      "cn": "圣职zero",
+      "raw": "圣职zero.shengzhizero",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\371\\50947b2aa2467327fbb884899ca3f4bf08F773.bobj",
+      "size": 587635
+    },
+    "weiersi": {
+      "key": "weiersi",
+      "cn": "威尔斯",
+      "raw": "威尔斯.weiersi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\375\\43f33c5b8800bba60112a103110d8055097377.bobj",
+      "size": 619383
+    },
+    "baozouleianna": {
+      "key": "baozouleianna",
+      "cn": "暴走蕾安娜",
+      "raw": "@B-sB!暴走蕾安娜.baozouleianna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\381\\a82b2c836e92f777a61c4fd88d1d658b0D257D.bobj",
+      "size": 861565
+    },
+    "juexingkelisi": {
+      "key": "juexingkelisi",
+      "cn": "觉醒克里斯",
+      "raw": "B-sB!觉醒克里斯.juexingkelisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\381\\d96beff2518bf0b59058567edd095e710A517D.bobj",
+      "size": 676221
+    },
+    "lingerluo": {
+      "key": "lingerluo",
+      "cn": "零二罗",
+      "raw": "零二罗.lingerluo",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\382\\013e6ad6252fafc6cfa4cd506e92d7ce1A497E.bobj",
+      "size": 1722750
+    },
+    "guizushaonian": {
+      "key": "guizushaonian",
+      "cn": "贵族少年",
+      "raw": "贵族少年.guizushaonian",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\382\\562371321f3bc131b2d52e6753c8e0600EA37E.bobj",
+      "size": 959358
+    },
+    "ydnsysz": {
+      "key": "ydnsysz",
+      "cn": "雅典娜十一时装",
+      "raw": "B-sB!雅典娜十一时装.ydnsysz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\382\\c13395704ef2027a087b356d6311a2b109B77E.bobj",
+      "size": 636798
+    },
+    "wujie": {
+      "key": "wujie",
+      "cn": "无界",
+      "raw": "无界.wujie",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\383\\f38fdd18d1a9b606f59ac7abbc20329b0BB97F.bobj",
+      "size": 768383
+    },
+    "luochalulu": {
+      "key": "luochalulu",
+      "cn": "罗刹露露",
+      "raw": "罗刹露露.luochalulu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\386\\636f8fe4c6d0a990363d97dcd4514f1d10FD82.bobj",
+      "size": 1113474
+    },
+    "renwulianxin": {
+      "key": "renwulianxin",
+      "cn": "任务链信",
+      "raw": "任务链信.renwulianxin",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\387\\eee5347eda15931496e5f8fac834601e015183.bobj",
+      "size": 86403
+    },
+    "nvtegong": {
+      "key": "nvtegong",
+      "cn": "女特工",
+      "raw": "女特工.nvtegong",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\388\\0b69b05add27c7314c379041c6aecc3e04F584.bobj",
+      "size": 324996
+    },
+    "bashenghong": {
+      "key": "bashenghong",
+      "cn": "八圣红",
+      "raw": "八圣红.bashenghong",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\388\\217446f3690d427ea47d18adb0698e70140584.bobj",
+      "size": 1312132
+    },
+    "nashisanshizhuang": {
+      "key": "nashisanshizhuang",
+      "cn": "娜十三时装",
+      "raw": "B-sB%娜十三时装.nashisanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\388\\469b4b9ea71db3979bd76a56fccebdaf138384.bobj",
+      "size": 1278852
+    },
+    "shaonvtaozi": {
+      "key": "shaonvtaozi",
+      "cn": "少女桃子",
+      "raw": "少女桃子.shaonvtaozi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\389\\d93b9c33f2aa28c52579708e06d5dba4091D85.bobj",
+      "size": 597381
+    },
+    "chenguohan": {
+      "key": "chenguohan",
+      "cn": "陈国汉",
+      "raw": "陈国汉.chenguohan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\391\\396336f1e56797fa9ba42f523e1cfb46053D87.bobj",
+      "size": 343431
+    },
+    "caibaoqishisi": {
+      "key": "caibaoqishisi",
+      "cn": "蔡宝奇十四",
+      "raw": "B-sB!蔡宝奇十四.caibaoqishisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\393\\05f90ccb5ea916b80f8d27b854e4fd030A3989.bobj",
+      "size": 670089
+    },
+    "sqlesssz": {
+      "key": "sqlesssz",
+      "cn": "山崎龙二时装",
+      "raw": "山崎龙二时装.sqlesssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\393\\b54652282555907a59cef1ee84ae7cad07CB89.bobj",
+      "size": 510857
+    },
+    "sitiao": {
+      "key": "sitiao",
+      "cn": "四条",
+      "raw": "四条.sitiao",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\393\\d633d550efe70058b25fc68e7e38f87f0D5989.bobj",
+      "size": 874889
+    },
+    "adierhaide": {
+      "key": "adierhaide",
+      "cn": "库拉",
+      "raw": "库拉.adierhaide",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\397\\46d396be6a0b12401c0166034abe771a0BCB8D.bobj",
+      "size": 773005
+    },
+    "tiangou": {
+      "key": "tiangou",
+      "cn": "天狗",
+      "raw": "天狗.tiangou",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\398\\293e19233c520a3ef207fd9c47cb63bc0BE78E.bobj",
+      "size": 780174
+    },
+    "luoshisi": {
+      "key": "luoshisi",
+      "cn": "罗十四",
+      "raw": "罗十四.luoshisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\399\\e1a29902f51d4bc2410ec66a91dec88309B38F.bobj",
+      "size": 635791
+    },
+    "dmwlszx": {
+      "key": "dmwlszx",
+      "cn": "大门五郎时装新",
+      "raw": "B-sB!大门五郎时装新.dmwlszx",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\401\\f328629f46035df4fb0bb3ddc3a668310A7791.bobj",
+      "size": 685969
+    },
+    "baige": {
+      "key": "baige",
+      "cn": "拜格",
+      "raw": "拜格.baige",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\406\\1060725c3919aaafe3ff62dc8f32211d03D396.bobj",
+      "size": 250774
+    },
+    "biligunzi": {
+      "key": "biligunzi",
+      "cn": "比利棍子",
+      "raw": "比利棍子.biligunzi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\407\\e91a12402cfc5d049ac6fae062b65a1701A197.bobj",
+      "size": 106903
+    },
+    "yongbing": {
+      "key": "yongbing",
+      "cn": "佣兵",
+      "raw": "佣兵.yongbing",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\409\\3d1768f1217c2d6efd96f22cc726b15705CD99.bobj",
+      "size": 380313
+    },
+    "xiuluocha": {
+      "key": "xiuluocha",
+      "cn": "修罗查",
+      "raw": "修罗查.xiuluocha",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\409\\4f7aa7e04fdac5eb52486a683ab22b3106F599.bobj",
+      "size": 456089
+    },
+    "qijiashe": {
+      "key": "qijiashe",
+      "cn": "七枷社",
+      "raw": "七枷社.qijiashe",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\410\\796c859bac16095666e988f5174b432d0A379A.bobj",
+      "size": 669594
+    },
+    "mlsssz": {
+      "key": "mlsssz",
+      "cn": "玛丽十四时装",
+      "raw": "玛丽十四时装.mlsssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\410\\e56406d71a69c6947a9393ad90af12690CF19A.bobj",
+      "size": 848282
+    },
+    "buff": {
+      "key": "buff",
+      "cn": "BUFF",
+      "raw": "BUFF.buff",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\415\\438de4fca66c73e99dbbbedb3cb01390026D9F.bobj",
+      "size": 159135
+    },
+    "buzhihuowushisi": {
+      "key": "buzhihuowushisi",
+      "cn": "不知火舞十四",
+      "raw": "B-sB&不知火舞十四.buzhihuowushisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\415\\a6359b654f3ec95e979b731de51f23c40F979F.bobj",
+      "size": 1021855
+    },
+    "bashen": {
+      "key": "bashen",
+      "cn": "八神",
+      "raw": "八神.bashen",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\415\\b1634a240430b78263b096bb2d9d34840FA79F.bobj",
+      "size": 1025951
+    },
+    "kof14banqibaihe": {
+      "key": "kof14banqibaihe",
+      "cn": "坂崎百合",
+      "raw": "坂崎百合.kof14banqibaihe",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\417\\badee04e5055f840f0d06b6e1d57d2720CAFA1.bobj",
+      "size": 831393
+    },
+    "luoboteshiyishizhuang": {
+      "key": "luoboteshiyishizhuang",
+      "cn": "罗伯特十一时装",
+      "raw": "B-sB/罗伯特十一时装.luoboteshiyishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\420\\910953f9bfc8abcfec3e056b2b0cab530BD7A4.bobj",
+      "size": 776100
+    },
+    "kelaosa": {
+      "key": "kelaosa",
+      "cn": "克劳萨",
+      "raw": "克劳萨.kelaosa",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\421\\c292b99d3d9957e179c02f41d428d58b0563A5.bobj",
+      "size": 353189
+    },
+    "luokehuohuade": {
+      "key": "luokehuohuade",
+      "cn": "洛克霍华德",
+      "raw": "B-sB!洛克霍华德.luokehuohuade",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\424\\7fff7a6ac580e5c401612ee4e9a0e80f0A39A8.bobj",
+      "size": 670120
+    },
+    "kelake": {
+      "key": "kelake",
+      "cn": "克拉克",
+      "raw": "克拉克.kelake",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\424\\f76abc4c2e17e8f640a58944c049218a04BDA8.bobj",
+      "size": 310696
+    },
+    "ruyueyinger": {
+      "key": "ruyueyinger",
+      "cn": "如月影二",
+      "raw": "如月影二.ruyueyinger",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\425\\87d60ff98bbadd2c47c20bdbac8c5e880413A9.bobj",
+      "size": 267177
+    },
+    "kulashisi": {
+      "key": "kulashisi",
+      "cn": "库拉十四",
+      "raw": "库拉十四.kulashisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\425\\bf2fd0e8722ad83c451f286b0a774fce0B8FA9.bobj",
+      "size": 757673
+    },
+    "heibanqiliang": {
+      "key": "heibanqiliang",
+      "cn": "黑坂崎良",
+      "raw": "黑坂崎良.heibanqiliang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\426\\40a86cb149deee5493de9c485758b44c1C01AA.bobj",
+      "size": 1835434
+    },
+    "dashe": {
+      "key": "dashe",
+      "cn": "大蛇",
+      "raw": "大蛇.dashe",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\429\\78ff857042855e7859bc89ca3a762a280BAFAD.bobj",
+      "size": 765869
+    },
+    "kulasssz": {
+      "key": "kulasssz",
+      "cn": "库拉十三时装",
+      "raw": "库拉十三时装.kulasssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\430\\0a3aa853b306ad130adb156c342b9fdb0EB7AE.bobj",
+      "size": 964526
+    },
+    "buzhihuowushisiwhx": {
+      "key": "buzhihuowushisiwhx",
+      "cn": "不知火舞十四",
+      "raw": "B-sB)不知火舞十四.buzhihuowushisiwhx",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\430\\f6813f9f1c7f1bd7fc93b955fd60d3d80FFFAE.bobj",
+      "size": 1048494
+    },
+    "haien": {
+      "key": "haien",
+      "cn": "海恩",
+      "raw": "海恩.haien",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\431\\87df2f0d5cb63a00a7ca365ac9b53d82099BAF.bobj",
+      "size": 629679
+    },
+    "siwangweisi": {
+      "key": "siwangweisi",
+      "cn": "死亡薇丝",
+      "raw": "死亡薇丝.siwangweisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\432\\26c08193e0ef1ead64846bafe5e5f7d008D5B0.bobj",
+      "size": 578992
+    },
+    "wudaohuoji": {
+      "key": "wudaohuoji",
+      "cn": "武道祸忌",
+      "raw": "武道祸忌.wudaohuoji",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\434\\1548f979734ecca1665bfa1cb52ae21506B7B2.bobj",
+      "size": 440242
+    },
+    "bawangwan": {
+      "key": "bawangwan",
+      "cn": "霸王丸",
+      "raw": "霸王丸.bawangwan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\436\\a0d5d8b49e0d498e2d1cd7c1488d8417103DB4.bobj",
+      "size": 1064372
+    },
+    "bairen": {
+      "key": "bairen",
+      "cn": "拜仁",
+      "raw": "拜仁.bairen",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\441\\3f03f6d6b22bd75b66780cdfa2ea27b604B7B9.bobj",
+      "size": 309177
+    },
+    "heibanqiliangjunzhuang": {
+      "key": "heibanqiliangjunzhuang",
+      "cn": "黑坂崎良军装",
+      "raw": "B-sB-黑坂崎良军装.heibanqiliangjunzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\441\\b6a74fd90e96b2600fac3ad64d27f1ea206FB9.bobj",
+      "size": 2125753
+    },
+    "xueshengcao": {
+      "key": "xueshengcao",
+      "cn": "学生草",
+      "raw": "学生草.xueshengcao",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\446\\7fea4a51f29b05ad0065b017dc31612b08CDBE.bobj",
+      "size": 576958
+    },
+    "xinquanchongshi": {
+      "key": "xinquanchongshi",
+      "cn": "新拳崇时",
+      "raw": "新拳崇时.xinquanchongshi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\446\\c50352c0a65d7c4edda5250b5d734d0311ADBE.bobj",
+      "size": 1158590
+    },
+    "erjietanghongwan": {
+      "key": "erjietanghongwan",
+      "cn": "二阶堂红丸",
+      "raw": "B-sB$二阶堂红丸.erjietanghongwan",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\448\\6982f98e73a43d00db05bfa77e9506a30775C0.bobj",
+      "size": 488896
+    },
+    "yongbingna": {
+      "key": "yongbingna",
+      "cn": "佣兵娜",
+      "raw": "佣兵娜.yongbingna",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\450\\8e2474ce907ecf25b8413e26d962990c07FBC2.bobj",
+      "size": 523202
+    },
+    "aqrsssz": {
+      "key": "aqrsssz",
+      "cn": "安琪儿十四时装",
+      "raw": "B-sB!安琪儿十四时装.aqrsssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\450\\92b498057539772df33ad86a9c15921d0CD3C2.bobj",
+      "size": 840642
+    },
+    "zuozhanjijia": {
+      "key": "zuozhanjijia",
+      "cn": "作战机甲",
+      "raw": "作战机甲.zuozhanjijia",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\451\\b09ceb7c734db040d9b6ce6e9e25b5fe050BC3.bobj",
+      "size": 330691
+    },
+    "bilishisi": {
+      "key": "bilishisi",
+      "cn": "比利十四",
+      "raw": "比利十四.bilishisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\458\\739869b3755d2afde0666fc15df742130917CA.bobj",
+      "size": 595914
+    },
+    "bilishisishizhuang": {
+      "key": "bilishisishizhuang",
+      "cn": "比利十四时装",
+      "raw": "B-sB)比利十四时装.bilishisishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\458\\e19df4866f6ec27753f3e5a3fbe589b108FDCA.bobj",
+      "size": 589258
+    },
+    "hongxiu": {
+      "key": "hongxiu",
+      "cn": "红修",
+      "raw": "红修.hongxiu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\459\\e3141a2e418f31d6d0ed47d773e4fdc009FFCB.bobj",
+      "size": 655307
+    },
+    "hwsdz": {
+      "key": "hwsdz",
+      "cn": "火舞圣诞装",
+      "raw": "火舞圣诞装.hwsdz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\461\\6b850d9cda7abf21e8241cd92fadfac90BF9CD.bobj",
+      "size": 784845
+    },
+    "syss": {
+      "key": "syss",
+      "cn": "瞬影15",
+      "raw": "瞬影15.syss",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\465\\1ca137abed90bfa8b1e21b84837e2ccb0DF9D1.bobj",
+      "size": 915921
+    },
+    "yinghuaya": {
+      "key": "yinghuaya",
+      "cn": "樱花雅",
+      "raw": "樱花雅.yinghuaya",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\466\\42d5f56910ccfc3ca032437b5c2ca7b513D9D2.bobj",
+      "size": 1300946
+    },
+    "shizhanyanshi": {
+      "key": "shizhanyanshi",
+      "cn": "实战演示",
+      "raw": "实战演示.shizhanyanshi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\467\\970df6f4dc72059158e19646667c5229042FD3.bobj",
+      "size": 274387
+    },
+    "xuexiu": {
+      "key": "xuexiu",
+      "cn": "血修",
+      "raw": "血修.xuexiu",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\468\\32461ab9b993b178772b3cbafc2d801c0B7BD4.bobj",
+      "size": 752596
+    },
+    "kukeli": {
+      "key": "kukeli",
+      "cn": "库克里",
+      "raw": "库克里.kukeli",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\468\\eed0f9795bf950e12a660254db7835950EE9D4.bobj",
+      "size": 977364
+    },
+    "caishisizhuang": {
+      "key": "caishisizhuang",
+      "cn": "蔡十四装",
+      "raw": "蔡十四装.caishisizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\471\\15e8e4d04b772a00e4da4d942f3ab0640C93D7.bobj",
+      "size": 824279
+    },
+    "heibaolei": {
+      "key": "heibaolei",
+      "cn": "黑暴蕾",
+      "raw": "黑暴蕾.heibaolei",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\472\\353d5aacafbf2a8457ed3ec6e6197ea30CC9D8.bobj",
+      "size": 838104
+    },
+    "yandi": {
+      "key": "yandi",
+      "cn": "炎帝",
+      "raw": "炎帝.yandi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\472\\9759090ac914789820591c828831bfc5093DD8.bobj",
+      "size": 605656
+    },
+    "lashisanshizhuang": {
+      "key": "lashisanshizhuang",
+      "cn": "拉十三时装",
+      "raw": "B-sB%拉十三时装.lashisanshizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\474\\5f29528b004f557ffa4ccea8c93cc67f0C27DA.bobj",
+      "size": 796634
+    },
+    "shenlewangui": {
+      "key": "shenlewangui",
+      "cn": "神乐万龟",
+      "raw": "神乐万龟.shenlewangui",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\475\\3a65eefbc314f6f8625bbd7dbcbb69b21941DB.bobj",
+      "size": 1655259
+    },
+    "jinguanzhang": {
+      "key": "jinguanzhang",
+      "cn": "金馆长",
+      "raw": "金馆长.jinguanzhang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\477\\1da404540c1259122f66b030d497c6dc2101DD.bobj",
+      "size": 2163165
+    },
+    "caoti": {
+      "key": "caoti",
+      "cn": "草薙",
+      "raw": "草薙.caoti",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\478\\48692f4dd04a4a9e7c3dfb8c98c5c5d50A75DE.bobj",
+      "size": 685534
+    },
+    "lifuku": {
+      "key": "lifuku",
+      "cn": "礼服库",
+      "raw": "礼服库.lifuku",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\481\\81777f2c0283cd82a89b418de71b89280B5FE1.bobj",
+      "size": 745441
+    },
+    "shengdanyige": {
+      "key": "shengdanyige",
+      "cn": "圣诞伊格",
+      "raw": "圣诞伊格.shengdanyige",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\482\\ad99daa1ebaa0280131dda28794f3cde1303E2.bobj",
+      "size": 1246178
+    },
+    "aosiwaerde": {
+      "key": "aosiwaerde",
+      "cn": "奥斯瓦尔德",
+      "raw": "奥斯瓦尔德.aosiwaerde",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\486\\2c67bd8fab4d582184bc03f2a3ed84430E47E6.bobj",
+      "size": 935910
+    },
+    "huangxiashizhuang": {
+      "key": "huangxiashizhuang",
+      "cn": "\"荒夏时装",
+      "raw": "B-sB\"荒夏时装.huangxiashizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\487\\6ea56d4d855b18c4cc7041295cf850940D43E7.bobj",
+      "size": 869351
+    },
+    "luobote": {
+      "key": "luobote",
+      "cn": "罗伯特",
+      "raw": "罗伯特.luobote",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\491\\1d1bb1823a0a87cf7e816cb12929861a0AB7EB.bobj",
+      "size": 702443
+    },
+    "makexima": {
+      "key": "makexima",
+      "cn": "马克西马",
+      "raw": "马克西马.makexima",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\491\\79364a36b9b166f0a00e7b10174321080491EB.bobj",
+      "size": 299499
+    },
+    "kof14liang": {
+      "key": "kof14liang",
+      "cn": "梁",
+      "raw": "梁.kof14liang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\491\\7f844f1adbb646d94cdc204d15f05b631161EB.bobj",
+      "size": 1139179
+    },
+    "bantiangoushizhuang": {
+      "key": "bantiangoushizhuang",
+      "cn": "坂天狗时装",
+      "raw": "B-sB'坂天狗时装.bantiangoushizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\492\\667c972c72b9e0b9b66cc85e0e20775e0F15EC.bobj",
+      "size": 988652
+    },
+    "lukaer": {
+      "key": "lukaer",
+      "cn": "卢卡尔",
+      "raw": "卢卡尔.lukaer",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\493\\338b7280a61044cac483d0661f8b10ad07FDED.bobj",
+      "size": 523757
+    },
+    "luoboteshiyi": {
+      "key": "luoboteshiyi",
+      "cn": "罗伯特十一",
+      "raw": "罗伯特十一.luoboteshiyi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\495\\82bc802b481a8aabff8eb640ce7571e708FBEF.bobj",
+      "size": 588783
+    },
+    "zhuitangzhuang": {
+      "key": "zhuitangzhuang",
+      "cn": "椎唐装",
+      "raw": "椎唐装.zhuitangzhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\496\\6056f49dd8b64c2d8347f2813cec396a052FF0.bobj",
+      "size": 339952
+    },
+    "falaowujie": {
+      "key": "falaowujie",
+      "cn": "法老无界",
+      "raw": "法老无界.falaowujie",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\496\\e6399dd9621652e91d20487394ea82700B4BF0.bobj",
+      "size": 740336
+    },
+    "caozhichaizhou": {
+      "key": "caozhichaizhou",
+      "cn": "草薙柴舟",
+      "raw": "草薙柴舟.caozhichaizhou",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\497\\98b0b57196e7654ce58a9dbaeeba82020625F1.bobj",
+      "size": 402929
+    },
+    "bashenjing": {
+      "key": "bashenjing",
+      "cn": "八神镜",
+      "raw": "八神镜.bashenjing",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\497\\e1dc0733f3164b1967f55634eefc36810F61F1.bobj",
+      "size": 1008113
+    },
+    "yishengaosi": {
+      "key": "yishengaosi",
+      "cn": "医生奥斯",
+      "raw": "医生奥斯.yishengaosi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\499\\f4948003e2d8bc147312cc8dc8c014871495F3.bobj",
+      "size": 1349107
+    },
+    "makeximashisishizhuang": {
+      "key": "makeximashisishizhuang",
+      "cn": "马克西马十四时装",
+      "raw": "B-sB3马克西马十四时装.makeximashisishizhuang",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\502\\037c9fd5f6c9117aa79c927458832931142DF6.bobj",
+      "size": 1322486
+    },
+    "yilishabai": {
+      "key": "yilishabai",
+      "cn": "伊丽莎白",
+      "raw": "伊丽莎白.yilishabai",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\502\\fa1f3c36eea754e4c56d47bbb05e83a00885F6.bobj",
+      "size": 558582
+    },
+    "emengjisi": {
+      "key": "emengjisi",
+      "cn": "噩梦吉斯",
+      "raw": "噩梦吉斯.emengjisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\503\\16c7816e87b07c3c1055dadfe1f7aebb0D01F7.bobj",
+      "size": 852471
+    },
+    "bsssdz": {
+      "key": "bsssdz",
+      "cn": "八十四圣诞装",
+      "raw": "八十四圣诞装.bsssdz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\505\\6540be0d8ea28853b3c26fc206e3c93b0BF9F9.bobj",
+      "size": 784889
+    },
+    "shenle": {
+      "key": "shenle",
+      "cn": "神乐",
+      "raw": "神乐.shenle",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\505\\e81cd82c0395074899bfd6c8f67ddf010BD3F9.bobj",
+      "size": 775161
+    },
+    "sysssz": {
+      "key": "sysssz",
+      "cn": "瞬影15时装",
+      "raw": "瞬影15时装.sysssz",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\507\\b44fe54c7c15f7924b3984148146bbd70D93FB.bobj",
+      "size": 889851
+    },
+    "dashekelisi": {
+      "key": "dashekelisi",
+      "cn": "大蛇克里斯",
+      "raw": "大蛇克里斯.dashekelisi",
+      "bobj": "d:\\Download\\拳皇98终极之战OL_9.3\\assets\\release\\510\\da5f9d036170bb2bf678bf5138c4fc2e0A19FE.bobj",
+      "size": 662014
+    },
+    "ziyuanRE": {
+      "cn": "ziyuanRE"
+    },
+    "yadiannaMG": {
+      "cn": "yadiannaMG"
+    },
+    "bashenshisi": {
+      "cn": "bashenshisi"
+    },
+    "caotijingshisi": {
+      "cn": "caotijingshisi"
+    },
+    "shichuizhenwu02": {
+      "cn": "shichuizhenwu02"
+    },
+    "kulaxw": {
+      "cn": "kulaxw"
+    },
+    "ctczUM": {
+      "cn": "ctczUM",
+      "bobj": ""
+    },
+    "bqbhHTTF": {
+      "cn": "bqbhHTTF",
+      "bobj": ""
+    },
+    "xxiaojie": {
+      "cn": "xxiaojie",
+      "bobj": ""
+    },
+    "blwXV": {
+      "cn": "blwXV",
+      "bobj": ""
+    },
+    "lctj": {
+      "cn": "lctj",
+      "bobj": ""
+    },
+    "lklsxv": {
+      "cn": "lklsxv",
+      "bobj": ""
+    },
+    "xewblbl": {
+      "cn": "xewblbl",
+      "bobj": ""
+    },
+    "xietou": {
+      "cn": "xietou",
+      "bobj": ""
+    },
+    "zhuiquanchong": {
+      "cn": "zhuiquanchong",
+      "bobj": ""
+    },
+    "zZero": {
+      "cn": "zZero",
+      "bobj": ""
+    }
+  },
+  "slug_to_key": {
+    "duo-lon-tai-lam": "duolongRE",
+    "hotaru-tai-lam": "syeyingRE",
+    "shion-tai-lam": "ziyuanRE",
+    "elisabeth-tai-lam": "ylsbRE",
+    "mukai-tai-lam": "wujieRE",
+    "ash-xoay-mau-phong-cuong": "heiaxiuRE",
+    "magaki-tai-lam": "huojiRE",
+    "saiki-tai-lam": "zhaisiRE",
+    "leona-di-tai-lam": "liannaLA",
+    "return-terry-bogard-2003": "teruiTR",
+    "igniz-tai-lam": "ygnzYG",
+    "mary-tai-lam": "maliML",
+    "iori-di-tai-lam": "bashenBZ",
+    "athena-tai-lam": "yadiannaMG",
+    "vice-tai-lam": "weisiKIV",
+    "jenet": "zhennite",
+    "shermie-loi-tai-lam": "lzxemKV",
+    "goenitz-tai-lam": "gaoniciRE",
+    "mature-tai-lam": "maizhuo13RE",
+    "orochi-tai-lam": "dasheXI",
+    "shen-woo-xi": "shenwuXI",
+    "saisyu-98-um": "ctczUM",
+    "andy-xv": "adbjdXV",
+    "najd": "najide",
+    "kusanagi": "lctj",
+    "hinako-xv": "stczXV",
+    "antonov": "adnfXV",
+    "momoko-xi": "taoziXI",
+    "joe-xv": "dongzhangXV",
+    "king-of-dinosaurs": "blwXV",
+    "omega-rugal-sieu-cap": "jjlkeXV",
+    "yuri-phi-yen": "bqbhHTTF",
+    "rock-howard-xv": "lkhhdXV",
+    "ryuji-xv": "sqleXV",
+    "geese-howard-xv": "jshhdXV",
+    "billy-xiv": "blkeXV",
+    "maxima-xv": "mkxmXV",
+    "kim-xiii": "jinjiapan",
+    "krohnen": "kelongxv",
+    "kula-xv": "kulaXVxw",
+    "k-xv": "kxv",
+    "shermie-noi-loan": "bzxem",
+    "yashiro-noi-loan": "bzqjsxv",
+    "chris-noi-loan": "lklsxv",
+    "chizuru-xv": "slqhxv",
+    "meitenkun-xv": "mtjxv",
+    "ash-xiii": "axiu13",
+    "benimaru-xv": "ejthwxv",
+    "lilly-kane": "lilikaien",
+    "athena-nu-than": "nsathena",
+    "whip-xiv": "weipuxiv",
+    "clark-xv": "kelakexv",
+    "ralf-xv": "laerfuxv",
+    "leona-xv": "lianna",
+    "w-rugal": "lukaer02um",
+    "heidern-xiv": "hadilan14",
+    "dolores": "deluolisi",
+    "isla": "yisila",
+    "shingo-02-um": "shichuizhenwu02",
+    "duo-lon-xiii": "dlss",
+    "athena-xi": "ydnsy",
+    "kula-xiii": "kulass",
+    "kyo-xiv": "caotijingshisi",
+    "krizalid-99": "glcldjj",
+    "vanessa-xiv": "wennisha14",
+    "iori-xiv": "bashenshisi",
+    "mary-xiv": "malishisi",
+    "ryuji-xiv": "ssless",
+    "robert-xiv": "luoshisi",
+    "mai-xiv": "buzhihuowushisi",
+    "angel-xiv": "aqrss",
+    "elisabeth-xi": "yilishabaishiyi",
+    "luong": "kof14liang",
+    "benimaru-xiii": "erjietanghongwanshisan",
+    "yashiro-luc-dia-kho-can": "ghddqjs",
+    "shermie-sam-set-cuong-no": "baozouxiaermi",
+    "chris-ngon-lua-dinh-menh": "dashekelisi",
+    "nakoruru-la-sat": "luochalulu",
+    "kukri": "kukeli",
+    "verse": "weiersi",
+    "hotaru": "shuangyeying",
+    "geese-nam-tran-ba-vuong": "emengjisi",
+    "hein": "haien",
+    "terry-soi-boc-pha": "niuzaiterui",
+    "saiki-sau-bien-than": "yaobizhaisi",
+    "rock-howard": "luokehuohuade",
+    "choi-xiv": "caibaoqishisi",
+    "chang-xiv": "chenguohanshisi",
+    "meitenkun": "mingtianjun",
+    "mizuchi": "jiaoshisan",
+    "duo-lon": "duolong",
+    "oswald": "aosiwaerde",
+    "tung-fu-rue": "tangwushu",
+    "elisabeth": "yilishabai",
+    "shion": "ziyuan",
+    "saiki": "zhaisi",
+    "mukai": "wujie",
+    "omega-rugal": "oumilukaer",
+    "shen-woo": "shenwu",
+    "lin": "lin",
+    "seth": "saisi",
+    "adelheid": "aidierhaide",
+    "li-xiangfei": "lixiangfei",
+    "nameless": "wuming",
+    "terry-2003": "lingsanterui",
+    "haohmaru": "bawangwan",
+    "igniz": "yigenisi",
+    "krizalid": "glcldjj",
+    "zero": "zZero",
+    "vanessa": "wennisha",
+    "k": "k",
+    "kula": "kula",
+    "goenitz": "gaonizi",
+    "rugal": "lukaer",
+    "orochi": "dashe",
+    "ramon": "luomeng",
+    "nakoruru": "nakelulu",
+    "bao": "bao",
+    "angel": "anqier",
+    "whip": "weipu",
+    "maxima": "makexima",
+    "heidern": "hadilan",
+    "krauser": "kelaosa",
+    "chris": "kelisi",
+    "takuma-sakazaki": "banqizhuomo",
+    "shermie": "xiaermi",
+    "yashiro-nanakase": "qijiashe",
+    "ralf-jones": "laerfu",
+    "shingo-yabuki": "shichuizhenwu",
+    "athena-asamiya": "magongyadianna",
+    "goro-daimon": "damenwulang",
+    "andy-bogard": "andi",
+    "vice": "weisi",
+    "joe-higashi": "dongzhang",
+    "benimaru-nikaido": "erjietanghongwan",
+    "mature": "maizhuo",
+    "ryo-sakazaki": "banqiliang",
+    "yuri-sakazaki": "banqiyouli",
+    "kim-kaphwan": "jinjiapan",
+    "athena-sieu-than-tuong": "yisanyadianna",
+    "yuri-xiv": "kof14banqibaihe",
+    "saisyu": "caozhichaizhou",
+    "kyo-nests": "baicaoti",
+    "mian": "meixing",
+    "tieu-thu-x": "xxiaojie",
+    "ash": "axiu",
+    "shunei": "shunying",
+    "shunei-xv": "syss",
+    "magaki": "huoji",
+    "goeniko": "gaonizinv",
+    "daimon-02-um": "dmwl",
+    "goenitz-02-um": "baofenggao",
+    "igniz-02-um": "csigniz",
+    "king-xiii": "qiongshisan",
+    "maxima-xiv": "makeximashisi",
+    "k-sieu-viet": "Kshisi",
+    "kula-tinh-linh-bang": "kulashisi",
+    "cuc-han-de-nhi": "wushitiangou",
+    "mr-karate-ii": "banqiliangtiangou",
+    "mrkarate": "tiangou",
+    "mature-ve-dep-tan-khoc": "maizhuoshisan",
+    "vice-nu-cuoi-tu-vong": "siwangweixiaoweisi",
+    "kensou-tieu-long-phi-thien": "xinquanzong",
+    "sie-kensou": "zhuiquanzong",
+    "clark-manh-bao": "kelakeshisan",
+    "ralf-quan-nhan": "laerfushisan",
+    "leona-chien-binh-tham-lang": "heibaolei",
+    "robert-xi": "luoboteshiyi",
+    "geese-ac-mong": "jisishisi",
+    "mai-mi": "huowufu",
+    "kyo-hoa-viem-phat-trac": "yandi",
+    "iori-ban-nang": "zhuaba",
+    "clone-zero": "kelongzero",
+    "maki": "shenlewangui",
+    "jhun-hoon": "quanxun",
+    "robert-2002-um": "lingerluo",
+    "benimaru-2003": "lingsanhongwan",
+    "ukyo": "juyoujing",
+    "athena-2002-um": "lingerya",
+    "leona-dị": "baozouleianna",
+    "iori-dị": "baozoubashen",
+    "geese": "jisi",
+    "hinako": "sitiao",
+    "momoko": "taozi",
+    "foxy": "huosi",
+    "heavy-d": "hawei",
+    "mr-big": "baige",
+    "shermie-lôi": "hkdgxem",
+    "yashiro-thổ": "baozouqijiashe",
+    "chris-hỏa": "xinshekelisi",
+    "kasumi": "tengtangxiangcheng",
+    "eiji": "ruyueyinger",
+    "clark": "kelake",
+    "leona": "leianna",
+    "robert": "luobote",
+    "billy": "bili",
+    "mai": "buzhihuowu",
+    "chin": "zhenyuanzhai",
+    "ryuji": "shanqilonger",
+    "chizuru": "shenle",
+    "terry": "terui",
+    "choi": "caibaojian",
+    "iori": "bashen",
+    "kyo": "caotijing",
+    "mary": "mali",
+    "chang": "chenguohan",
+    "orochi-shermie": "luoqi",
+    "orochi-yashiro": "bairen",
+    "jyazu": "xietou",
+    "sylvie-paula-paula": "xewblbl",
+    "kensou-xi": "zhuiquanchong"
+  }
+}

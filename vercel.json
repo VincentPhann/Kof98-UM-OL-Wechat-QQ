@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "api/*.py": {
+      "includeFiles": "_private/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/media/(.*)", "destination": "/api/img?p=$1" },
+    { "source": "/_private/(.*)", "destination": "/api/not-found" },
+    { "source": "/server.py", "destination": "/api/not-found" }
+  ]
+}

@@ -1,0 +1,425 @@
+[
+  {
+    "slug": "s2",
+    "name": "Mùa Giải S2",
+    "cn": "S2赛季",
+    "category": "season",
+    "color": "emerald",
+    "desc": "Các võ sĩ thuộc kỷ nguyên Mùa Giải S2 với cơ chế Tái Lâm và chỉ số đột phá.",
+    "icon": "/media/images/tags/s2.png"
+  },
+  {
+    "slug": "s1",
+    "name": "Mùa Giải S1",
+    "cn": "S1赛季",
+    "category": "season",
+    "color": "sky",
+    "desc": "Các võ sĩ trụ cột thuộc Mùa Giải S1 khởi đầu kỷ nguyên mới.",
+    "icon": "/media/images/tags/s1.png"
+  },
+  {
+    "slug": "dong-mau-orochi",
+    "name": "Dòng Máu Orochi",
+    "cn": "大蛇之血",
+    "category": "character",
+    "color": "purple",
+    "desc": "Võ sĩ mang huyết thống hoặc sức mạnh hắc ám của Đại Xà Orochi.",
+    "icon": "/media/images/tags/dong-mau-orochi.png"
+  },
+  {
+    "slug": "su-dung-lua",
+    "name": "Sử Dụng Lửa",
+    "cn": "火焰流",
+    "category": "character",
+    "color": "red",
+    "desc": "Võ sĩ chuyên điều khiển hỏa diễm, gây Thiêu Đốt và xuyên kháng.",
+    "icon": "/media/images/tags/su-dung-lua.png"
+  },
+  {
+    "slug": "doi-truong",
+    "name": "Đội Trưởng",
+    "cn": "队长",
+    "category": "character",
+    "color": "amber",
+    "desc": "Sở hữu kỹ năng Đội Trưởng kích hoạt hiệu ứng toàn đội hình.",
+    "icon": "/media/images/tags/doi-truong.png"
+  },
+  {
+    "slug": "nu-gioi",
+    "name": "Nữ Giới",
+    "cn": "女性",
+    "category": "character",
+    "color": "rose",
+    "desc": "Các nữ võ sĩ hưởng lợi từ đội hình Nữ Quyền và Túc Mệnh Nữ.",
+    "icon": "/media/images/tags/nu-gioi.png"
+  },
+  {
+    "slug": "dao-thuat-nests",
+    "name": "Tổ Chức NESTS",
+    "cn": "音巢",
+    "category": "character",
+    "color": "sky",
+    "desc": "Thành viên hoặc vật thí nghiệm thuộc tập đoàn công nghệ hắc ám NESTS.",
+    "icon": "/media/images/tags/dao-thuat-nests.png"
+  },
+  {
+    "slug": "thoi-khong-xa",
+    "name": "Kẻ Đến Từ Quá Khứ",
+    "cn": "遥远彼之地",
+    "category": "character",
+    "color": "purple",
+    "desc": "Các thành viên của tộc Thời Không Xa (Saiki, Ash, Mukai, Magaki, Shion).",
+    "icon": "/media/images/tags/thoi-khong-xa.png"
+  },
+  {
+    "slug": "ky-luc-nam-thanh",
+    "name": "Tam Thần Khí",
+    "cn": "三神器",
+    "category": "character",
+    "color": "amber",
+    "desc": "Người nắm giữ Thảo Thế Kiếm, Bát Xích Quỳnh Câu Ngọc và Bát Chỉ Kính.",
+    "icon": "/media/images/tags/ky-luc-nam-thanh.png"
+  },
+  {
+    "slug": "su-dung-bang",
+    "name": "Sử Dụng Băng",
+    "cn": "冰霜",
+    "category": "character",
+    "color": "cyan",
+    "desc": "Điều khiển băng giá, đóng băng mục tiêu và giảm tốc độ hồi nộ.",
+    "icon": "/media/images/tags/su-dung-bang.png"
+  },
+  {
+    "slug": "su-dung-loi",
+    "name": "Sử Dụng Sấm Sét",
+    "cn": "雷电",
+    "category": "character",
+    "color": "indigo",
+    "desc": "Tấn công bằng lôi điện, gây Tê Liệt và sát thương xuyên thấu.",
+    "icon": "/media/images/tags/su-dung-loi.png"
+  },
+  {
+    "slug": "vo-si-quyen-cuoc",
+    "name": "Cực Hạn Lưu",
+    "cn": "极限流",
+    "category": "character",
+    "color": "orange",
+    "desc": "Môn đồ võ quán Cực Hạn Lưu với liên kích và hỗ trợ đồng môn.",
+    "icon": "/media/images/tags/vo-si-quyen-cuoc.png"
+  },
+  {
+    "slug": "linh-danh-thue",
+    "name": "Đội Ikari",
+    "cn": "怒队",
+    "category": "character",
+    "color": "emerald",
+    "desc": "Quân nhân tinh nhuệ dưới trướng Heidern với kỷ luật thép.",
+    "icon": "/media/images/tags/linh-danh-thue.png"
+  },
+  {
+    "slug": "boss-huyen-thoai",
+    "name": "Trùm Huyền Thoại",
+    "cn": "Boss",
+    "category": "character",
+    "color": "rose",
+    "desc": "Những trùm cuối mang uy áp tuyệt đối trên đấu trường KOF.",
+    "icon": "/media/images/tags/boss-huyen-thoai.png"
+  },
+  {
+    "slug": "phan-cong",
+    "name": "Phản Công",
+    "cn": "反击",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Tự động phản kích hoặc tung chiêu đáp trả khi bản thân/đồng đội chịu đòn.",
+    "icon": "/media/images/tags/phan-cong.png"
+  },
+  {
+    "slug": "sat-thuong-duy-tri",
+    "name": "Sát Thương Duy Trì",
+    "cn": "持续伤害",
+    "category": "skill",
+    "color": "red",
+    "desc": "Gây Thiêu Đốt, Trúng Độc, Chảy Máu cộng dồn mỗi lượt.",
+    "icon": "/media/images/tags/sat-thuong-duy-tri.png"
+  },
+  {
+    "slug": "truy-kich",
+    "name": "Truy Kích",
+    "cn": "追击",
+    "category": "skill",
+    "color": "orange",
+    "desc": "Kích hoạt thêm đòn đánh phụ hoặc Tuyệt kĩ ngoài lượt khi đủ điều kiện.",
+    "icon": "/media/images/tags/truy-kich.png"
+  },
+  {
+    "slug": "nguoi-thanh-tay",
+    "name": "Người Thanh Tẩy",
+    "cn": "净化者",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Giải trừ trạng thái bất lợi, khống chế cho bản thân và đồng đội.",
+    "icon": "/media/images/tags/nguoi-thanh-tay.png"
+  },
+  {
+    "slug": "nguoi-suy-yeu",
+    "name": "Người Suy Yếu",
+    "cn": "妨害者",
+    "category": "skill",
+    "color": "amber",
+    "desc": "Áp đặt giảm Công, Thủ, Tỉ lệ miễn thương hoặc Hồn lực lên phe địch.",
+    "icon": "/media/images/tags/nguoi-suy-yeu.png"
+  },
+  {
+    "slug": "gioi-han-sat-thuong",
+    "name": "Giới Hạn Sát Thương",
+    "cn": "受伤限制",
+    "category": "skill",
+    "color": "sky",
+    "desc": "Giới hạn sát thương tối đa nhận mỗi đòn, giúp trụ vững trước dồn dame.",
+    "icon": "/media/images/tags/gioi-han-sat-thuong.png"
+  },
+  {
+    "slug": "nguoi-xoa-buff",
+    "name": "Người Xóa Buff",
+    "cn": "驱除者",
+    "category": "skill",
+    "color": "red",
+    "desc": "Xóa bỏ các hiệu ứng có lợi, lá chắn hoặc bất tử của kẻ địch.",
+    "icon": "/media/images/tags/nguoi-xoa-buff.png"
+  },
+  {
+    "slug": "pha-giap",
+    "name": "Phá Giáp",
+    "cn": "破甲",
+    "category": "skill",
+    "color": "rose",
+    "desc": "Bỏ qua phòng thủ, phá khiên và làm suy yếu tuyến trước đối phương.",
+    "icon": "/media/images/tags/pha-giap.png"
+  },
+  {
+    "slug": "cuong-tap",
+    "name": "Cường Tập",
+    "cn": "强袭",
+    "category": "skill",
+    "color": "red",
+    "desc": "Tập trung hỏa lực xuyên phá tuyến sau hoặc mục tiêu máu thấp.",
+    "icon": "/media/images/tags/cuong-tap.png"
+  },
+  {
+    "slug": "tuong-sat",
+    "name": "Tường Sắt",
+    "cn": "铁壁",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Gia tăng phòng thủ, kháng bạo và chống đỡ cực đại cho tuyến đầu.",
+    "icon": "/media/images/tags/tuong-sat.png"
+  },
+  {
+    "slug": "chua-tri",
+    "name": "Chữa Trị",
+    "cn": "治疗",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Hồi phục lượng lớn HP cho bản thân và đồng đội theo % Công hoặc HP.",
+    "icon": "/media/images/tags/chua-tri.png"
+  },
+  {
+    "slug": "chua-tri-bai-huyet",
+    "name": "Chữa Trị Bại Huyết",
+    "cn": "败血治疗",
+    "category": "skill",
+    "color": "purple",
+    "desc": "Hồi máu kèm cơ chế chuyển hóa sát thương hoặc hút máu bất chấp giảm hồi.",
+    "icon": "/media/images/tags/chua-tri-bai-huyet.png"
+  },
+  {
+    "slug": "ky-nang-khu-vuc",
+    "name": "Kỹ Năng Khu Vực",
+    "cn": "领域",
+    "category": "skill",
+    "color": "indigo",
+    "desc": "Triển khai kết giới/vùng lĩnh vực ảnh hưởng toàn sân trong nhiều lượt.",
+    "icon": "/media/images/tags/ky-nang-khu-vuc.png"
+  },
+  {
+    "slug": "nguoi-gay-hai",
+    "name": "Người Gây Hại",
+    "cn": "致残",
+    "category": "skill",
+    "color": "orange",
+    "desc": "Gây thương tích nặng khiến địch giảm sát thương và khả năng hồi phục.",
+    "icon": "/media/images/tags/nguoi-gay-hai.png"
+  },
+  {
+    "slug": "don-hoa",
+    "name": "Độn Hóa",
+    "cn": "钝化",
+    "category": "skill",
+    "color": "purple",
+    "desc": "Làm chậm tốc độ tích nộ và giảm tỉ lệ kích hoạt độc chiêu của địch.",
+    "icon": "/media/images/tags/don-hoa.png"
+  },
+  {
+    "slug": "hoi-sinh",
+    "name": "Hồi Sinh",
+    "cn": "复活",
+    "category": "skill",
+    "color": "amber",
+    "desc": "Tái sinh sau khi bị hạ gục với lượng HP và nộ khí nhất định.",
+    "icon": "/media/images/tags/hoi-sinh.png"
+  },
+  {
+    "slug": "khong-che-cung",
+    "name": "Khống Chế Cứng",
+    "cn": "硬控",
+    "category": "skill",
+    "color": "sky",
+    "desc": "Gây Choáng, Đóng Băng, Hóa Đá, Hồn Loạn khóa hoàn toàn hành động.",
+    "icon": "/media/images/tags/khong-che-cung.png"
+  },
+  {
+    "slug": "hut-no",
+    "name": "Hút Nộ",
+    "cn": "吸怒",
+    "category": "skill",
+    "color": "purple",
+    "desc": "Giảm nộ khí mục tiêu và chuyển hóa thành nộ khí cho bản thân hoặc đồng minh.",
+    "icon": "/media/images/tags/hut-no.png"
+  },
+  {
+    "slug": "tang-no",
+    "name": "Tăng Nộ",
+    "cn": "回怒",
+    "category": "skill",
+    "color": "amber",
+    "desc": "Cung cấp nộ khí tức thì giúp đồng đội tung Tuyệt kĩ liên tục.",
+    "icon": "/media/images/tags/tang-no.png"
+  },
+  {
+    "slug": "mien-khong-che",
+    "name": "Miễn Khống Chế",
+    "cn": "免控",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Kháng các hiệu ứng Choáng, Tê Liệt, Câm Lặng, Đóng Băng.",
+    "icon": "/media/images/tags/mien-khong-che.png"
+  },
+  {
+    "slug": "bat-tu",
+    "name": "Bất Tử / Khóa Máu",
+    "cn": "锁血",
+    "category": "skill",
+    "color": "rose",
+    "desc": "Không thể bị hạ gục ngay trong lượt đầu hoặc giữ tối thiểu 1 HP.",
+    "icon": "/media/images/tags/bat-tu.png"
+  },
+  {
+    "slug": "xuyen-giap",
+    "name": "Sát Thương Chuẩn",
+    "cn": "真实伤害",
+    "category": "skill",
+    "color": "red",
+    "desc": "Gây sát thương bỏ qua phòng thủ và lá chắn của mục tiêu.",
+    "icon": "/media/images/tags/xuyen-giap.png"
+  },
+  {
+    "slug": "la-chan",
+    "name": "Tạo Khiên",
+    "cn": "护盾",
+    "category": "skill",
+    "color": "sky",
+    "desc": "Tạo lớp lá chắn hấp thụ sát thương cho bản thân hoặc hàng ngang.",
+    "icon": "/media/images/tags/la-chan.png"
+  },
+  {
+    "slug": "chi-mang",
+    "name": "Bạo Kích Cao",
+    "cn": "暴击",
+    "category": "skill",
+    "color": "red",
+    "desc": "Tăng mạnh tỉ lệ bạo kích và sát thương bạo kích bí truyền.",
+    "icon": "/media/images/tags/chi-mang.png"
+  },
+  {
+    "slug": "ho-tro-dong-doi",
+    "name": "Hỗ Trợ Đồng Đội",
+    "cn": "辅助",
+    "category": "skill",
+    "color": "emerald",
+    "desc": "Chia sẻ chỉ số, hiệu ứng bảo vệ hoặc kết nối liên hiệp cùng đồng minh.",
+    "icon": "/media/images/tags/ho-tro-dong-doi.png"
+  },
+  {
+    "slug": "danh-lan",
+    "name": "Sát Thương Lan",
+    "cn": "溅射",
+    "category": "skill",
+    "color": "orange",
+    "desc": "Lan truyền một phần sát thương sang các mục tiêu xung quanh.",
+    "icon": "/media/images/tags/danh-lan.png"
+  },
+  {
+    "slug": "cam-lang",
+    "name": "Câm Lặng",
+    "cn": "沉默",
+    "category": "skill",
+    "color": "indigo",
+    "desc": "Phong ấn khả năng tung Tuyệt kĩ của mục tiêu trong 1–2 lượt.",
+    "icon": "/media/images/tags/cam-lang.png"
+  },
+  {
+    "slug": "thieu-dot-linh-hon",
+    "name": "Linh Hồn Thiêu Đốt",
+    "cn": "魂燃",
+    "category": "skill",
+    "color": "red",
+    "desc": "Thiêu đốt đặc biệt không thể bị thanh tẩy thông thường.",
+    "icon": "/media/images/tags/thieu-dot-linh-hon.png"
+  },
+  {
+    "slug": "an-than",
+    "name": "Ẩn Thân / Né Tránh",
+    "cn": "隐身",
+    "category": "skill",
+    "color": "cyan",
+    "desc": "Tránh bị chọn làm mục tiêu trực tiếp hoặc tăng mạnh tỉ lệ né.",
+    "icon": "/media/images/tags/an-than.png"
+  },
+  {
+    "slug": "khac-che-ve",
+    "name": "Khắc Chế Hệ Vệ",
+    "cn": "克防",
+    "category": "skill",
+    "color": "rose",
+    "desc": "Gây thêm sát thương cộng thêm lên võ sĩ hệ Vệ.",
+    "icon": "/media/images/tags/khac-che-ve.png"
+  },
+  {
+    "slug": "khac-che-da",
+    "name": "Khắc Chế Hệ Đả",
+    "cn": "克攻",
+    "category": "skill",
+    "color": "amber",
+    "desc": "Áp chế sát thương và bạo kích của võ sĩ hệ Đả.",
+    "icon": "/media/images/tags/khac-che-da.png"
+  },
+  {
+    "slug": "tang-cuong-bi-truyen",
+    "name": "Cường Hóa Bí Truyền",
+    "cn": "秘传",
+    "category": "skill",
+    "color": "purple",
+    "desc": "Gia tăng sát thương và tỉ lệ chặn sát thương bí truyền.",
+    "icon": "/media/images/tags/tang-cuong-bi-truyen.png"
+  },
+  {
+    "slug": "bien-hinh",
+    "name": "Biến Thân / Thức Tỉnh",
+    "cn": "变身",
+    "category": "skill",
+    "color": "amber",
+    "desc": "Chuyển đổi trạng thái chiến đấu mở khóa bộ kỹ năng cường hóa.",
+    "icon": "/media/images/tags/bien-hinh.png"
+  }
+]

@@ -1,0 +1,248 @@
+:root,
+html.dark {
+  --arcade-950: 8 11 15;
+  --arcade-900: 13 17 23;
+  --arcade-850: 18 22 29;
+  --arcade-800: 22 27 34;
+  --arcade-700: 33 38 45;
+  --arcade-600: 48 54 61;
+  color-scheme: dark;
+}
+
+html.light,
+html:not(.dark) {
+  --arcade-950: 241 245 249;
+  --arcade-900: 248 250 252;
+  --arcade-850: 241 245 249;
+  --arcade-800: 255 255 255;
+  --arcade-700: 226 232 240;
+  --arcade-600: 203 213 225;
+  color-scheme: light;
+}
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+}
+
+body {
+  min-height: 100vh;
+  background-color: rgb(var(--arcade-900));
+  color: rgb(30 41 59);
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html.dark body {
+  color: rgb(243 244 246);
+}
+
+body *::selection {
+  background-color: rgb(239 68 68);
+  color: #ffffff;
+}
+
+@media (min-width: 1800px) {
+  .container-1800 {
+    max-width: 1800px;
+  }
+}
+
+/* Rarity badges */
+.badge-rarity-lr {
+  border-radius: 0.25rem;
+  border: 1px solid rgb(244 63 94);
+  background-color: rgba(244, 63, 94, 0.2);
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: rgb(253 164 175);
+  box-shadow: 0 0 18px rgba(244, 63, 94, 0.6);
+}
+
+html:not(.dark) .badge-rarity-lr {
+  color: rgb(190 18 60);
+  background-color: rgba(244, 63, 94, 0.12);
+}
+
+.badge-rarity-ur {
+  border-radius: 0.25rem;
+  border: 1px solid rgb(245 158 11);
+  background-color: rgba(245, 158, 11, 0.2);
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: rgb(253 230 138);
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.6);
+}
+
+html:not(.dark) .badge-rarity-ur {
+  color: rgb(180 83 9);
+  background-color: rgba(245, 158, 11, 0.14);
+}
+
+.badge-rarity-sr {
+  border-radius: 0.25rem;
+  border: 1px solid rgb(168 85 247);
+  background-color: rgba(168, 85, 247, 0.2);
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: rgb(233 213 255);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.6);
+}
+
+html:not(.dark) .badge-rarity-sr {
+  color: rgb(126 34 206);
+  background-color: rgba(168, 85, 247, 0.14);
+}
+
+/* Mobile frosted glass dock */
+.mobile-glass-dock {
+  background: rgba(16, 21, 30, 0.82);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+html:not(.dark) .mobile-glass-dock {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.15);
+}
+
+/* Card glow borders */
+.card-glow-lr {
+  border: 2px solid rgba(244, 63, 94, 0.65);
+  box-shadow: 0 0 18px rgba(244, 63, 94, 0.24);
+}
+
+.card-glow-lr:hover {
+  border-color: rgb(244 63 94);
+  box-shadow: 0 0 24px rgba(244, 63, 94, 0.5);
+}
+
+.card-glow-ur {
+  border: 2px solid rgba(245, 158, 11, 0.6);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.2);
+}
+
+.card-glow-sr {
+  border: 2px solid rgba(168, 85, 247, 0.55);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.2);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--arcade-900));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--arcade-600));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(100 116 139);
+}
+
+/* Skill text highlighter */
+.hl-num {
+  color: #facc15;
+  font-weight: 800;
+}
+
+html:not(.dark) .hl-num {
+  color: #b45309;
+}
+
+.hl-stack {
+  color: #34d399;
+  font-weight: 700;
+}
+
+html:not(.dark) .hl-stack {
+  color: #047857;
+}
+
+.hl-formula {
+  display: inline-block;
+  padding: 0.05rem 0.45rem;
+  border-radius: 0.375rem;
+  background-color: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fde68a;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+html:not(.dark) .hl-formula {
+  color: #92400e;
+  background-color: rgba(245, 158, 11, 0.14);
+}
+
+.hl-status {
+  display: inline-block;
+  padding: 0.02rem 0.45rem;
+  border-radius: 0.375rem;
+  background-color: rgba(14, 165, 233, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  color: #7dd3fc;
+  font-weight: 700;
+}
+
+html:not(.dark) .hl-status {
+  color: #0369a1;
+  background-color: rgba(14, 165, 233, 0.12);
+}
+
+.hl-bracket {
+  color: #fbbf24;
+  font-weight: 800;
+}
+
+html:not(.dark) .hl-bracket {
+  color: #b45309;
+}
+
+/* Diagonal stripes background for 7-day mission panel */
+.mission-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 12px,
+    transparent 12px,
+    transparent 24px
+  );
+}
+
+/* Subtle dot pattern for planners */
+.planner-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

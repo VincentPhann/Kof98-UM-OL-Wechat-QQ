@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f19" />
+  <title>KOF98 Server Trung — Cẩm Nang & Dữ Liệu Võ Sĩ</title>
+  <script>
+    (function () {
+      const saved = localStorage.getItem('kof98_theme') || 'dark';
+      document.documentElement.classList.remove('dark', 'light');
+      document.documentElement.classList.add(saved);
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            arcade: {
+              950: 'rgb(var(--arcade-950) / <alpha-value>)',
+              900: 'rgb(var(--arcade-900) / <alpha-value>)',
+              850: 'rgb(var(--arcade-850) / <alpha-value>)',
+              800: 'rgb(var(--arcade-800) / <alpha-value>)',
+              700: 'rgb(var(--arcade-700) / <alpha-value>)',
+              600: 'rgb(var(--arcade-600) / <alpha-value>)',
+            },
+            fighter: {
+              da: '#ef4444',
+              ve: '#f59e0b',
+              ki: '#805ad5',
+            },
+            rarity: {
+              lr: '#f43f5e',
+              ur: '#f59e0b',
+              sr: '#a855f7',
+            },
+          },
+          boxShadow: {
+            'glow-lr': '0 0 18px rgba(244, 63, 94, 0.45)',
+            'glow-ur': '0 0 18px rgba(245, 158, 11, 0.45)',
+            'glow-sr': '0 0 18px rgba(168, 85, 247, 0.45)',
+            'glow-da': '0 0 18px rgba(239, 68, 68, 0.4)',
+            'glow-ve': '0 0 18px rgba(245, 158, 11, 0.4)',
+            'glow-ki': '0 0 18px rgba(128, 90, 213, 0.45)',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-arcade-900 text-slate-800 dark:text-gray-100">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-40 border-b border-arcade-700/80 bg-arcade-800/95 backdrop-blur-md">
+    <div class="max-w-[1760px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#/" class="flex items-center gap-2.5 shrink-0 group">
+        <img
+          data-ksrc="/media/images/logo.png"
+          alt="KOF98"
+          class="w-9 h-9 rounded-lg object-cover border border-red-500/50 shadow-glow-da"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none" class="w-9 h-9 rounded-lg bg-gradient-to-br from-red-500 to-amber-500 items-center justify-center font-black text-white text-sm shadow">98</div>
+        <span class="font-black uppercase tracking-wider text-sm sm:text-base bg-gradient-to-r from-red-400 via-amber-300 to-purple-400 bg-clip-text text-transparent group-hover:brightness-110 transition">
+          KOF98 SERVER TRUNG
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-1 overflow-x-auto no-scrollbar py-1" aria-label="Primary Navigation">
+        <!-- Populated by app.js -->
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="pwa-install-btn"
+          type="button"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black text-xs shadow transition cursor-pointer"
+          title="Cài đặt ứng dụng về màn hình chính"
+        >
+          <span>📲</span>
+          <span class="leading-tight text-left">Cài Đặt App</span>
+        </button>
+
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          class="theme-toggle-btn w-9 h-9 rounded-lg border border-arcade-600 bg-arcade-850 hover:bg-arcade-700 flex items-center justify-center text-amber-400 transition cursor-pointer"
+          title="Chuyển giao diện Sáng / Tối"
+          aria-label="Toggle theme"
+        >
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="app-root" class="flex-1 w-full max-w-[1760px] container-1800 mx-auto px-3 sm:px-6 lg:px-8 py-6">
+    <!-- Dynamic view injected here -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-arcade-700/70 bg-arcade-800/70 py-6 pb-28 lg:pb-6 text-center text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-[1760px] mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>© 2026 <span class="font-bold text-slate-700 dark:text-slate-200">KOF98 Server Trung</span>. Built with Tailwind CSS.</p>
+      <p class="text-[11px] opacity-80">Cơ sở dữ liệu Võ Sĩ, Viện Trợ, Duyên Ngầm, Tính Năng, Rương, Sổ Thẻ, Cây Thế Giới & Nhiệm Vụ 7 Ngày</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING BOTTOM DOCK -->
+  <div id="mobile-bottom-dock" class="lg:hidden fixed bottom-3 left-3 right-3 z-50 mobile-glass-dock rounded-2xl px-2 py-1.5">
+    <div class="grid grid-cols-5 gap-1 items-center" id="mobile-dock-items">
+      <!-- Populated by app.js -->
+    </div>
+  </div>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div id="mobile-dock-sheet" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div id="mobile-sheet-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="absolute bottom-20 left-3 right-3 rounded-2xl bg-arcade-800 border border-arcade-600 p-4 shadow-2xl max-h-[75vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3 pb-2 border-b border-arcade-700">
+        <span class="font-black text-sm uppercase tracking-wider text-amber-400">Menu Danh Mục</span>
+        <button id="mobile-sheet-close" class="w-8 h-8 rounded-lg bg-arcade-700 text-slate-300 flex items-center justify-center">✕</button>
+      </div>
+      <div id="mobile-sheet-links" class="grid grid-cols-2 gap-2 mb-3"></div>
+      <div class="flex items-center gap-2 pt-2 border-t border-arcade-700">
+        <button id="mobile-theme-btn" class="flex-1 py-2.5 px-3 rounded-xl bg-arcade-700 text-xs font-bold text-slate-100">🌓 Đổi Sáng/Tối</button>
+        <button id="mobile-pwa-btn" class="flex-1 py-2.5 px-3 rounded-xl bg-amber-500 text-slate-950 text-xs font-black">📲 Cài Đặt App</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL MODAL CONTAINER -->
+  <div id="global-modal-root" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6">
+    <div id="global-modal-backdrop" class="absolute inset-0 bg-black/75 backdrop-blur-sm"></div>
+    <div id="global-modal-content" class="relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl bg-arcade-800 border border-arcade-600 shadow-2xl"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-box" class="hidden fixed top-20 right-4 z-[60] px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-xl border border-emerald-400/50"></div>
+
+  <!-- RUNTIME LOADER -->
+  <script>
+    (function () {
+      const K = new TextEncoder().encode('kof98_cn_2026_key');
+      const imgCache = new Map();
+      const queue = [];
+      let active = 0;
+      const MAX_CONC = 10;
+
+      function b64u(str) {
+        const bytes = new TextEncoder().encode(str);
+        let bin = '';
+        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function drain() {
+        while (active < MAX_CONC && queue.length) {
+          const job = queue.shift();
+          active++;
+          job().finally(() => { active--; drain(); });
+        }
+      }
+
+      window.__kLoadImgDataUri = function (url) {
+        if (!url || url.startsWith('data:')) return Promise.resolve(url || '');
+        if (imgCache.has(url)) return imgCache.get(url);
+        const p = new Promise((resolve) => {
+          queue.push(async () => {
+            try {
+              const res = await fetch('/api/res?t=' + b64u(url));
+              if (!res.ok) { resolve(''); return; }
+              const blob = await res.blob();
+              const fr = new FileReader();
+              fr.onloadend = () => resolve(typeof fr.result === 'string' ? fr.result : '');
+              fr.onerror = () => resolve('');
+              fr.readAsDataURL(blob);
+            } catch (_) {
+              resolve('');
+            }
+          });
+          drain();
+        });
+        imgCache.set(url, p);
+        return p;
+      };
+
+      function loadImgEl(el) {
+        if (!el || el.dataset.ksrcLoaded) return;
+        const u = el.getAttribute('data-ksrc') || '';
+        el.dataset.ksrcLoaded = '1';
+        el.removeAttribute('data-ksrc');
+        if (!u) {
+          el.dispatchEvent(new Event('error'));
+          return;
+        }
+        if (u.startsWith('data:')) {
+          el.src = u;
+          return;
+        }
+        window.__kLoadImgDataUri(u).then((durl) => {
+          if (durl) {
+            el.src = durl;
+          } else {
+            el.dispatchEvent(new Event('error'));
+          }
+        });
+      }
+
+      const io = typeof IntersectionObserver !== 'undefined'
+        ? new IntersectionObserver((entries) => {
+            for (const ent of entries) {
+              if (ent.isIntersecting) {
+                io.unobserve(ent.target);
+                loadImgEl(ent.target);
+              }
+            }
+          }, { rootMargin: '450px 0px' })
+        : null;
+
+      function scanNode(node) {
+        if (!node || node.nodeType !== 1) return;
+        if (node.tagName === 'IMG' && node.hasAttribute('data-ksrc')) {
+          if (io && node.getAttribute('loading') === 'lazy') io.observe(node);
+          else loadImgEl(node);
+        }
+        if (node.querySelectorAll) {
+          node.querySelectorAll('img[data-ksrc]').forEach((img) => {
+            if (io && img.getAttribute('loading') === 'lazy') io.observe(img);
+            else loadImgEl(img);
+          });
+        }
+      }
+
+      new MutationObserver((muts) => {
+        for (const m of muts) {
+          for (const n of m.addedNodes) scanNode(n);
+        }
+      }).observe(document.documentElement, { childList: true, subtree: true });
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => scanNode(document.body));
+      } else {
+        scanNode(document.body);
+      }
+
+      fetch('/api/boot')
+        .then((r) => r.json())
+        .then((j) => {
+          if (!j || !j.p) return;
+          const bin = atob(j.p);
+          const out = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i) ^ K[i % K.length];
+          const code = new TextDecoder().decode(out);
+          (new Function(code))();
+        });
+    })();
+  </script>
+</body>
+</html>
