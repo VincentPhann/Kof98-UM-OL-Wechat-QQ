@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import gzip
 import struct
 import sqlite3
 import plistlib
@@ -171,9 +172,9 @@ def get_fighter_anim(key):
         bobj_path = os.path.join(APK_RELEASE, u.replace('/', os.sep))
         cn_name = key
 
-    cache_file = os.path.join(ANIM_CACHE_DIR, f'bmcx_v2_{key}.json')
+    cache_file = os.path.join(ANIM_CACHE_DIR, f'bmcx_v2_{key}.json.gz')
     if os.path.exists(cache_file):
-        with open(cache_file, 'r', encoding='utf-8') as f:
+        with gzip.open(cache_file, 'rt', encoding='utf-8') as f:
             return json.load(f)
 
     if not os.path.exists(bobj_path) or not os.path.exists(APK_DB):
@@ -266,6 +267,6 @@ def get_fighter_anim(key):
         'plist': plist_frames,
         'matched': matched,
     }
-    with open(cache_file, 'w', encoding='utf-8') as f:
-        json.dump(payload, f, ensure_ascii=False)
+    with gzip.open(cache_file, 'wt', encoding='utf-8', compresslevel=6) as f:
+        json.dump(payload, f, ensure_ascii=False, separators=(',', ':'))
     return payload

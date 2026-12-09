@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import gzip
 import zlib
 import struct
 import sqlite3
@@ -406,9 +407,9 @@ def _load_single_spine_from_reslib(key):
 
 def get_spine_anim(key, base_key=None):
     cache_tag = f'{key}__{base_key}' if base_key and base_key != key else key
-    cache_file = os.path.join(ANIM_CACHE_DIR, f'spine_v5_{cache_tag}.json')
+    cache_file = os.path.join(ANIM_CACHE_DIR, f'spine_v5_{cache_tag}.json.gz')
     if os.path.exists(cache_file):
-        with open(cache_file, 'r', encoding='utf-8') as f:
+        with gzip.open(cache_file, 'rt', encoding='utf-8') as f:
             return json.load(f)
 
     # Prefer exact reslib+update.sql lookup
@@ -533,6 +534,6 @@ def get_spine_anim(key, base_key=None):
         'txb': txb,
         'txf': txf,
     }
-    with open(cache_file, 'w', encoding='utf-8') as f:
-        json.dump(payload, f, ensure_ascii=False)
+    with gzip.open(cache_file, 'wt', encoding='utf-8', compresslevel=6) as f:
+        json.dump(payload, f, ensure_ascii=False, separators=(',', ':'))
     return payload
