@@ -289,7 +289,7 @@ class KofHandler(SimpleHTTPRequestHandler):
             slug = ''
             for part in qs.split('&'):
                 if part.startswith('slug='):
-                    slug = urllib.request.unquote(part[5:])
+                    slug = urllib.parse.unquote(part[5:])
             ha_path = os.path.join(PRIVATE_DIR, 'hero-audio.json')
             hid, items, tiers = None, [], {}
             if os.path.isfile(ha_path):
