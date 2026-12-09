@@ -1,0 +1,119 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+# Private data and the app's source files are read by the functions at runtime.
+[functions.api]
+  included_files = ["_private/*.json", "app.js", "utils.js", "data/**", "views/**"]
+
+[functions.anim-bmcx]
+  included_files = ["_private/anim-cache/bmcx_v2_*.json.gz"]
+
+[functions.anim-spine]
+  included_files = ["_private/anim-cache/spine_v5_*.json.gz"]
+
+# Keep private data and raw source files off the public site — the browser
+# receives the app only through /api/boot (same as the local Python server).
+[[redirects]]
+  from = "/_private/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/data/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/views/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/__pycache__/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/__pycache__/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/app.js"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/utils.js"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/server.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/bmcx_helper.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/spine_helper.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/_shared.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/bundle.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/fighter.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/img.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/api/roster.py"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/vercel.json"
+  to = "/404"
+  status = 404
+  force = true
