@@ -163,6 +163,10 @@ def resolve_local_asset(req_path: str):
         rel = req_path[len('/anim-png/'):].lstrip('/')
         if not rel.lower().endswith('.png'):
             return None
+        local_root = os.path.abspath(os.path.join(ROOT_DIR, 'anim-png'))
+        fp_local = os.path.abspath(os.path.join(local_root, rel.replace('/', os.sep)))
+        if fp_local.startswith(local_root + os.sep) and os.path.isfile(fp_local):
+            return fp_local
         dec_root = os.path.abspath(os.path.join(APK_BASE, 'decoded_png'))
         fp = os.path.abspath(os.path.join(dec_root, rel.replace('/', os.sep)))
         return fp if fp.startswith(dec_root + os.sep) and os.path.isfile(fp) else None
@@ -308,10 +312,12 @@ class KofHandler(SimpleHTTPRequestHandler):
             if '..' in fname or '\\' in fname or not fname.lower().endswith('.mp3'):
                 self.send_error(403, 'Forbidden')
                 return
-            if '/' in fname:
-                fp = os.path.join(APK_BASE, 'assets', 'release', fname.replace('/', os.sep))
-            else:
-                fp = os.path.join(APK_BASE, 'audio_mp3', fname)
+            fp = os.path.join(ROOT_DIR, 'audio-mp3', fname.replace('/', os.sep))
+            if not os.path.isfile(fp):
+                if '/' in fname:
+                    fp = os.path.join(APK_BASE, 'assets', 'release', fname.replace('/', os.sep))
+                else:
+                    fp = os.path.join(APK_BASE, 'audio_mp3', fname)
             if not os.path.isfile(fp):
                 self.send_error(404, 'Not Found')
                 return

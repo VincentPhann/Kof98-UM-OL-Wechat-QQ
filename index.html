@@ -176,7 +176,8 @@
         const p = new Promise((resolve) => {
           queue.push(async () => {
             try {
-              const res = await fetch('/api/res?t=' + b64u(url));
+              let res = await fetch('/api/res?t=' + b64u(url));
+              if (!res.ok) res = await fetch(url);
               if (!res.ok) { resolve(''); return; }
               const blob = await res.blob();
               const fr = new FileReader();

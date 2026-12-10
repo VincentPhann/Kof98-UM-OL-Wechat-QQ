@@ -6,12 +6,6 @@
     "api/boot.py": {
       "includeFiles": "{app.js,utils.js,data/**,views/**}"
     },
-    "api/res.py": {
-      "includeFiles": "{media/**,assets/**}"
-    },
-    "api/img.py": {
-      "includeFiles": "media/**"
-    },
     "api/*.py": {
       "includeFiles": "_private/*.json"
     }
@@ -23,8 +17,6 @@
     { "source": "/_private/(.*)", "destination": "/api/not-found" },
     { "source": "/data/(.*)", "destination": "/api/not-found" },
     { "source": "/views/(.*)", "destination": "/api/not-found" },
-    { "source": "/media/(.*)", "destination": "/api/not-found" },
-    { "source": "/anim-png/(.*)", "destination": "/api/not-found" },
     { "source": "/app.js", "destination": "/api/not-found" },
     { "source": "/utils.js", "destination": "/api/not-found" },
     { "source": "/server.py", "destination": "/api/not-found" }
