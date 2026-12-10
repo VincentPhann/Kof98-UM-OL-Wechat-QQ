@@ -1,12 +1,32 @@
 {
   "functions": {
+    "api/anim.py": {
+      "includeFiles": "_private/anim-cache/**"
+    },
+    "api/boot.py": {
+      "includeFiles": "{app.js,utils.js,data/**,views/**}"
+    },
+    "api/res.py": {
+      "includeFiles": "{media/**,assets/**}"
+    },
+    "api/img.py": {
+      "includeFiles": "media/**"
+    },
     "api/*.py": {
-      "includeFiles": "_private/**"
+      "includeFiles": "_private/*.json"
     }
   },
   "rewrites": [
-    { "source": "/media/(.*)", "destination": "/api/img?p=$1" },
+    { "source": "/api/anim-index", "destination": "/api/anim_index" },
+    { "source": "/api/hero-audio", "destination": "/api/hero_audio" },
+    { "source": "/api/sound-index", "destination": "/api/sound_index" },
     { "source": "/_private/(.*)", "destination": "/api/not-found" },
+    { "source": "/data/(.*)", "destination": "/api/not-found" },
+    { "source": "/views/(.*)", "destination": "/api/not-found" },
+    { "source": "/media/(.*)", "destination": "/api/not-found" },
+    { "source": "/anim-png/(.*)", "destination": "/api/not-found" },
+    { "source": "/app.js", "destination": "/api/not-found" },
+    { "source": "/utils.js", "destination": "/api/not-found" },
     { "source": "/server.py", "destination": "/api/not-found" }
   ]
 }

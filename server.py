@@ -1,7 +1,6 @@
 import os
 import re
 import json
-import gzip
 import base64
 import urllib.request
 import urllib.parse
@@ -183,31 +182,15 @@ class KofHandler(SimpleHTTPRequestHandler):
         self.send_header('Cache-Control', 'no-store, must-revalidate')
         super().end_headers()
 
-    def _send_bytes(self, raw_bytes: bytes, ctype: str, cache_ctrl: str = None):
-        ae = self.headers.get('Accept-Encoding', '')
-        if 'gzip' in ae and len(raw_bytes) > 512:
-            body = gzip.compress(raw_bytes, compresslevel=5)
-            self.send_response(200)
-            self.send_header('Content-Type', ctype)
-            self.send_header('Content-Encoding', 'gzip')
-            self.send_header('Content-Length', str(len(body)))
-            if cache_ctrl:
-                self.send_header('Cache-Control', cache_ctrl)
-            self.end_headers()
-            self.wfile.write(body)
-            return
-        self.send_response(200)
-        self.send_header('Content-Type', ctype)
-        self.send_header('Content-Length', str(len(raw_bytes)))
-        if cache_ctrl:
-            self.send_header('Cache-Control', cache_ctrl)
-        self.end_headers()
-        self.wfile.write(raw_bytes)
-
     def do_GET(self):
         clean_path = self.path.split('?')[0]
         if clean_path == '/api/boot':
-            self._send_bytes(build_client_bundle_bytes(), 'application/json; charset=utf-8')
+            resp_bytes = build_client_bundle_bytes()
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json; charset=utf-8')
+            self.send_header('Content-Length', str(len(resp_bytes)))
+            self.end_headers()
+            self.wfile.write(resp_bytes)
             return
         if clean_path == '/api/res':
             qs = self.path.split('?', 1)[1] if '?' in self.path else ''
@@ -374,7 +357,11 @@ class KofHandler(SimpleHTTPRequestHandler):
                 self.send_error(404, 'Not Found')
                 return
             resp_bytes = json.dumps(payload, ensure_ascii=False).encode('utf-8')
-            self._send_bytes(resp_bytes, 'application/json; charset=utf-8')
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json; charset=utf-8')
+            self.send_header('Content-Length', str(len(resp_bytes)))
+            self.end_headers()
+            self.wfile.write(resp_bytes)
             return
         if (
             clean_path.startswith('/_private')
